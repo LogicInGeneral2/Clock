@@ -6,15 +6,16 @@ import { JummahTimes } from "@/types/JummahTimesType"
 import { MosqueMetadataType, MosqueData } from "@/types/MosqueDataType"
 import { find } from "lodash"
 import moment from "moment"
+import fs from "node:fs"
+import path from "node:path"
 
-const MOSQUE_API_ENDPOINT = process.env.MOSQUE_API_ENDPOINT ?? ""
-const DAY_FOR_UPCOMING = parseInt(process.env?.UPCOMING_PRAYER_DAY ?? "3")
+const DAY_FOR_UPCOMING = Number.parseInt(process.env?.UPCOMING_PRAYER_DAY ?? "3")
 
+// Read directly from the SD card storage instead of HTTP fetch
 export async function getMosqueData(): Promise<MosqueData> {
-  const response = await fetch(MOSQUE_API_ENDPOINT, {
-    next: { revalidate: 30 },
-  })
-  return response.json()
+  const filePath = path.join(process.cwd(), 'mosque-data.json');
+  const fileContents = fs.readFileSync(filePath, 'utf8');
+  return JSON.parse(fileContents);
 }
 
 export async function getPrayerTimeForDayMonth(

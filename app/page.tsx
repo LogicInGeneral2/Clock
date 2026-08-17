@@ -1,23 +1,16 @@
 import Clock from "@/components/Clock/Clock"
-import ConnectionMonitor from "@/components/ConnectionMonitor/ConnectionMonitor"
 import Date from "@/components/Date/Date"
-import FullscreenButton from "@/components/Fullscreen"
 import PrayerTimes from "@/components/PrayerTimes/PrayerTimes"
 import ServiceWorker from "@/components/ServiceWorker/ServiceWorker"
-import PrayerStatus from "@/components/Status"
 import { preloadAudioFiles } from "@/services/audio"
 import {
-  getJummahTimes,
   getMetaData,
-  getPrayerTimesForUpcomingDays,
   getPrayerTimesForToday,
   getPrayerTimesForTomorrow,
 } from "@/services/MosqueDataService"
 import type {
   DailyPrayerTime,
-  UpcomingPrayerTimes,
 } from "@/types/DailyPrayerTimeType"
-import type { JummahTimes } from "@/types/JummahTimesType"
 import type { MosqueMetadataType } from "@/types/MosqueDataType"
 import type { Metadata } from "next"
 
@@ -32,10 +25,6 @@ export async function generateMetadata(): Promise<Metadata> {
 export default async function Home() {
   const today: DailyPrayerTime = await getPrayerTimesForToday()
   const tomorrow: DailyPrayerTime = await getPrayerTimesForTomorrow()
-  const jummahTimes: JummahTimes = await getJummahTimes()
-  const mosqueMetadata: MosqueMetadataType = await getMetaData()
-  const upcomingPrayerDays: UpcomingPrayerTimes[] =
-    await getPrayerTimesForUpcomingDays()
 
   // Preload audio files, including silent.mp3
   preloadAudioFiles([
@@ -60,10 +49,7 @@ export default async function Home() {
   ])
 
   return (
-    <>
       <main className="md:p-5 relative">
-        <ConnectionMonitor />
-        <FullscreenButton />
         <div className="md:grid md:grid-cols-8">
           <div className="md:col-span-5">
             <div className="p-4 md:p-6">
@@ -72,11 +58,6 @@ export default async function Home() {
             <div className="p-4 md:p-6">
               <Date />
             </div>
-            {/* Prayer Times 
-            <div className="p-4 md:p-6">
-              <PrayerStatus today={today} />
-            </div>
-            */}
           </div>
           <div className="p-4 md:p-6 md:col-span-3">
             <PrayerTimes today={today} tomorrow={tomorrow} />
@@ -84,6 +65,5 @@ export default async function Home() {
         </div>
         <ServiceWorker />
       </main>
-    </>
   )
 }
