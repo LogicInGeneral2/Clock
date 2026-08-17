@@ -6,7 +6,7 @@ interface PrayerStatusProps {
   tomorrow?: DailyPrayerTime
 }
 
-export default function PrayerStatus({ today, tomorrow }: PrayerStatusProps) {
+export default function PrayerStatus({ today, tomorrow }: Readonly<PrayerStatusProps>) {
   const currentPrayer = getCurrentPrayer(today)
   const nextPrayer = getNextPrayer(today)
   const prayerNames = ["Fajr", "Zuhr", "Asr", "Maghrib", "Isha"]

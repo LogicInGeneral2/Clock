@@ -5,12 +5,11 @@ import { useEffect, useState, useRef } from "react"
 import {
   cleanupAudio,
   playAudioWithPriority,
-  preloadAudioFiles,
   keepAudioContextAlive,
   handleVisibilityChange,
 } from "@/services/audio"
 
-export default function Clock({ darkMode = false }: { darkMode?: boolean }) {
+export default function Clock({ darkMode = false }: Readonly<{ darkMode?: boolean }>) {
   const format = "h:mm:ss A"
   const [time, setTime] = useState(moment().format(format))
   const intervalRef = useRef<NodeJS.Timeout | null>(null)
@@ -99,7 +98,7 @@ export default function Clock({ darkMode = false }: { darkMode?: boolean }) {
       <time className="text-5xl md:text-[5rem] font-bold">
         {time.split("").map((char, i) => (
           <span
-            key={i}
+            key={char + i}
             className={`inline-block w-[1ch] text-center ${
               !darkMode ? "text-mosqueGreen" : "text-gray-500"
             }`}

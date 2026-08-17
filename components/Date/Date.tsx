@@ -2,7 +2,7 @@
 
 import moment from "moment-hijri"
 
-export default function Date() {
+export default function DynamicDate() {
   const dayName = moment().format("dddd,")
   const englishDate = moment().format("D MMMM YYYY")
   const hijriDate = moment().locale("en").format("iD iMMMM iYYYY")

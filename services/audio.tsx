@@ -204,7 +204,7 @@ export const playAudioWithPriority = async (
     return
   }
 
-  if (typeof volume !== "number" || isNaN(volume)) {
+  if (typeof volume !== "number" || Number.isNaN(volume)) {
     console.error("playAudioWithPriority: Volume must be a number")
     return
   }

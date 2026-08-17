@@ -1,3 +1,4 @@
+// @ts-expect-error -- Next.js handles global CSS side-effect imports at build time.
 import "./globals.css"
 import { Inter } from "next/font/google"
 
@@ -16,9 +17,9 @@ export const metadata = {
 
 export default function RootLayout({
   children,
-}: {
+}: Readonly<{
   children: React.ReactNode
-}) {
+}>) {
   return (
     <html lang="en">
       <head>

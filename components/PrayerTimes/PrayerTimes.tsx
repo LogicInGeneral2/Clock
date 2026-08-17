@@ -1,23 +1,50 @@
 "use client"
 
-import { useEffect, useState, useRef } from "react"
-import { getCurrentPrayer, getNextPrayer } from "@/services/PrayerTimeService"
+import { useEffect, useState, useRef, useMemo } from "react"
+import { getCurrentPrayer } from "@/services/PrayerTimeService"
 import { DailyPrayerTime } from "@/types/DailyPrayerTimeType"
 import moment from "moment"
 import {
   cleanupAudio,
   playAudioWithPriority,
-  preloadAudioFiles,
 } from "@/services/audio"
+
+// 1. Moved outside the component to prevent unnecessary re-creations and exhaustive-deps warnings
+const inferMomentTime = (
+  time: string,
+  prayerIndex: number,
+): moment.Moment => {
+  const parsedTime = moment(time, ["h:mm", "hh:mm"])
+  if (prayerIndex === 0) {
+    // Fajr: Assume AM
+    return parsedTime.hour() >= 0 && parsedTime.hour() < 12
+      ? parsedTime
+      : parsedTime.subtract(12, "hours")
+  } else {
+    // Other prayers: Assume PM
+    return parsedTime.hour() < 12 ? parsedTime.add(12, "hours") : parsedTime
+  }
+}
+
+// 2. Moved outside the component
+const createTimingKey = (
+  prayerLabel: string,
+  type: string,
+  time: moment.Moment,
+): string => {
+  return `${prayerLabel}-${type}-${time.format("YYYY-MM-DD-HH-mm-ss")}`
+}
 
 export default function PrayerTimes({
   today,
   tomorrow,
-}: {
+}: Readonly<{
   today: DailyPrayerTime
   tomorrow: DailyPrayerTime
-}) {
-  const PrayerTimesArray = [
+}>) {
+  
+  // 3. Wrapped in useMemo so the array reference remains stable across renders
+  const PrayerTimesArray = useMemo(() => [
     {
       label: "Fajr",
       data: today.fajr,
@@ -43,7 +70,7 @@ export default function PrayerTimes({
       data: today.isha,
       tomorrow: tomorrow.isha,
     },
-  ]
+  ], [today, tomorrow])
 
   const [currentPrayerTime, setCurrentPrayerTime] = useState(
     getCurrentPrayer(today),
@@ -52,32 +79,6 @@ export default function PrayerTimes({
   const prayerIntervalRef = useRef<NodeJS.Timeout | null>(null)
   const audioIntervalRef = useRef<NodeJS.Timeout | null>(null)
   const lastTriggeredRef = useRef<Set<string>>(new Set())
-
-  // Helper function to infer moment time (from PrayerTimeService)
-  const inferMomentTime = (
-    time: string,
-    prayerIndex: number,
-  ): moment.Moment => {
-    const parsedTime = moment(time, ["h:mm", "hh:mm"])
-    if (prayerIndex === 0) {
-      // Fajr: Assume AM
-      return parsedTime.hour() >= 0 && parsedTime.hour() < 12
-        ? parsedTime
-        : parsedTime.subtract(12, "hours")
-    } else {
-      // Other prayers: Assume PM
-      return parsedTime.hour() < 12 ? parsedTime.add(12, "hours") : parsedTime
-    }
-  }
-
-  // Create unique key for prayer timing to prevent duplicate triggers
-  const createTimingKey = (
-    prayerLabel: string,
-    type: string,
-    time: moment.Moment,
-  ): string => {
-    return `${prayerLabel}-${type}-${time.format("YYYY-MM-DD-HH-mm-ss")}`
-  }
 
   useEffect(() => {
     console.log("Setting up prayer time monitoring...")
@@ -219,7 +220,7 @@ export default function PrayerTimes({
       }
       cleanupAudio()
     }
-  }, [today]) // Re-setup when today's prayer times change
+  }, [today, PrayerTimesArray]) // 4. Added PrayerTimesArray to the dependency array
 
   return (
     <table className="text-white mx-auto table-auto border-collapse border-none w-full">
