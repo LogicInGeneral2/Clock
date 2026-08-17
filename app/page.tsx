@@ -4,21 +4,17 @@ import PrayerTimes from "@/components/PrayerTimes/PrayerTimes"
 import ServiceWorker from "@/components/ServiceWorker/ServiceWorker"
 import { preloadAudioFiles } from "@/services/audio"
 import {
-  getMetaData,
   getPrayerTimesForToday,
   getPrayerTimesForTomorrow,
 } from "@/services/MosqueDataService"
-import type {
-  DailyPrayerTime,
-} from "@/types/DailyPrayerTimeType"
-import type { MosqueMetadataType } from "@/types/MosqueDataType"
+import type { DailyPrayerTime } from "@/types/DailyPrayerTimeType"
 import type { Metadata } from "next"
 
+// Hardcode the metadata for personal offline use
 export async function generateMetadata(): Promise<Metadata> {
-  const mosqueMetadata: MosqueMetadataType = await getMetaData()
   return {
-    title: `${mosqueMetadata.name} Prayer Times | MosqueScreen Project by MosqueOS`,
-    description: `${mosqueMetadata.address} | ${mosqueMetadata.name} | MosqueScreen Project by MosqueOS`,
+    title: "Prayer Clock",
+    description: "Personal offline prayer clock running on Raspberry Pi",
   }
 }
 
@@ -26,9 +22,9 @@ export default async function Home() {
   const today: DailyPrayerTime = await getPrayerTimesForToday()
   const tomorrow: DailyPrayerTime = await getPrayerTimesForTomorrow()
 
-  // Preload audio files, including silent.mp3
+  // Preload audio files
   preloadAudioFiles([
-    "/audio/silent.mp3", // Add silent audio
+    "/audio/silent.mp3",
     "/audio/1.mp3",
     "/audio/2.mp3",
     "/audio/3.mp3",
