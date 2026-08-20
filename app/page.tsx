@@ -10,6 +10,8 @@ import {
 import type { DailyPrayerTime } from "@/types/DailyPrayerTimeType"
 import type { Metadata } from "next"
 
+export const dynamic = "force-dynamic";
+
 // Hardcode the metadata for personal offline use
 export async function generateMetadata(): Promise<Metadata> {
   return {

@@ -96,7 +96,7 @@ export default function PrayerTimes({
 
     audioIntervalRef.current = setInterval(() => {
       const currentTime = moment()
-      const isFriday = currentTime.day() === 5
+      const isFriday = currentTime.day() === 4
 
       PrayerTimesArray.forEach((prayer, index) => {
         try {
