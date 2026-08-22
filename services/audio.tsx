@@ -16,7 +16,6 @@ let silentLoop: Howl | null = null
 let contextMonitorInterval: NodeJS.Timeout | null = null
 let heartbeatInterval: NodeJS.Timeout | null = null
 let isAudioEnabled = false
-let audioQueue: { path: string; priority: AudioPriority; volume: number }[] = []
 
 // Enhanced audio context management
 const ensureAudioContext = async (): Promise<boolean> => {
@@ -53,6 +52,15 @@ const ensureAudioContext = async (): Promise<boolean> => {
     console.error("Failed to ensure AudioContext:", error)
     return false
   }
+}
+
+// Send logs
+const logToServer = (level: string, message: string) => {
+  console.log(`[${level}] ${message}`)
+  fetch('/api/logger', {
+    method: 'POST',
+    body: JSON.stringify({ level, message }),
+  }).catch(() => {}) // Fire and forget
 }
 
 // More aggressive audio context monitoring
@@ -179,77 +187,44 @@ export const keepAudioContextAlive = (): Howl => {
   return silentLoop
 }
 
-// Process audio queue
-const processAudioQueue = (): void => {
-  if (audioQueue.length === 0) return
-
-  const nextAudio = audioQueue.shift()
-  if (nextAudio) {
-    playAudioWithPriority(nextAudio.path, nextAudio.priority, nextAudio.volume)
-  }
-}
 
 export const playAudioWithPriority = async (
   audioPath: string,
   priority: AudioPriority,
   volume: number = 1.0,
 ): Promise<void> => {
-  if (typeof audioPath !== "string" || audioPath.trim() === "") {
-    console.error("playAudioWithPriority: Invalid audioPath")
-    return
-  }
-
-  if (!priorityOrder[priority]) {
-    console.error(`playAudioWithPriority: Invalid priority: ${priority}`)
-    return
-  }
-
-  if (typeof volume !== "number" || Number.isNaN(volume)) {
-    console.error("playAudioWithPriority: Volume must be a number")
-    return
-  }
+  if (!priorityOrder[priority]) return
 
   const contextReady = await ensureAudioContext()
   if (!contextReady) {
-    console.error("AudioContext not ready, cannot play audio")
+    console.error(`AudioContext failed for ${audioPath}`)
     return
   }
 
   const newPriority = priorityOrder[priority]
 
-  // IMPROVED: Only interrupt if new audio has HIGHER priority (lower number)
-  if (
-    currentHowl?.playing() &&
-    currentPriority < newPriority && // Changed from <= to <
-    currentHowl !== silentLoop
-  ) {
-    console.log(
-      `Audio already playing with higher priority (${currentPriority} vs ${newPriority}), queueing...`,
-    )
-    // Queue the audio instead of discarding it
-    audioQueue.push({ path: audioPath, priority, volume })
-    return
-  }
-
-  // Stop current audio only if new one has higher priority
-  if (currentHowl && currentHowl !== silentLoop) {
-    console.log(`Stopping current audio for higher priority: ${priority}`)
-    currentHowl.stop()
-    currentHowl.off("end")
-    currentHowl.off("playerror")
-    currentHowl = null
+  // STRICT CLASHING RULE: If current is playing and has higher or equal priority (lower number), DISCARD new audio
+  if (currentHowl?.playing() && currentHowl !== silentLoop) {
+    if (currentPriority <= newPriority) {
+      console.warn(`Blocked ${audioPath} (Priority ${newPriority}). Currently playing Priority ${currentPriority}.`)
+      return 
+    } else {
+      console.log(`Interrupting current audio for higher priority: ${audioPath}`)
+      currentHowl.stop()
+      // Remove old listeners so they don't fire on the interrupted audio
+      currentHowl.off("end")
+      currentHowl.off("playerror")
+      currentHowl.off("loaderror")
+      currentHowl.off("stop")
+      currentHowl = null
+    }
   }
 
   if (!audioCache[audioPath]) {
-    console.log(`Loading audio: ${audioPath}`)
     audioCache[audioPath] = new Howl({
       src: [audioPath],
       preload: true,
       format: ["mp3"],
-      onloaderror: (id, error) => {
-        console.error(`Failed to load audio (${audioPath}):`, error)
-        processAudioQueue() // Try next in queue if this fails
-      },
     })
   }
 
@@ -257,28 +232,34 @@ export const playAudioWithPriority = async (
   currentHowl.volume(Math.max(0, Math.min(1, volume)))
   currentPriority = newPriority
 
-  console.log(`Playing audio: ${audioPath} with priority: ${priority}`)
-
+  console.log(`Attempting to play ${audioPath} [Priority: ${priority}]`)
   const playId = currentHowl.play()
 
-  // Clear any existing event listeners to prevent memory leaks
-  currentHowl.off("playerror")
-  currentHowl.off("end")
-
-  currentHowl.once("playerror", (id, error) => {
-    if (id === playId) {
-      console.error(`Error playing audio (${audioPath}):`, error)
-      currentHowl = null
-      currentPriority = Infinity
-      processAudioQueue() // Try next in queue
-    }
-  })
-
-  currentHowl.once("end", () => {
-    console.log(`Audio finished: ${audioPath}`)
+  // 1. Fails to load from the network or file system
+  currentHowl.once("loaderror", (id, error) => {
+    console.error(`AUDIO LOAD FATAL: Failed to load ${audioPath}. Error: ${error}`)
     currentHowl = null
     currentPriority = Infinity
-    processAudioQueue() // Play next in queue
+  })
+
+  // 2. Browser hardware/autoplay policy blocks the audio from starting
+  currentHowl.once("playerror", (id, error) => {
+    console.error(`AUDIO PLAY FATAL: Blocked from playing ${audioPath}. Error: ${error}`)
+    currentHowl = null
+    currentPriority = Infinity
+  })
+
+  // 3. Audio was forcefully killed or interrupted before finishing
+  currentHowl.once("stop", () => {
+    console.warn(`AUDIO INTERRUPTED: ${audioPath} was stopped prematurely.`)
+    // currentHowl is nullified in the clashing rule above when stop() is explicitly called
+  })
+
+  // 4. Audio completed perfectly
+  currentHowl.once("end", () => {
+    console.log(`AUDIO SUCCESS: ${audioPath} completed naturally.`)
+    currentHowl = null
+    currentPriority = Infinity
   })
 }
 
@@ -296,9 +277,6 @@ export const cleanupAudio = (): void => {
     clearInterval(heartbeatInterval)
     heartbeatInterval = null
   }
-
-  // Clear audio queue
-  audioQueue = []
 
   // Stop and unload all cached audio
   Object.keys(audioCache).forEach((key) => {

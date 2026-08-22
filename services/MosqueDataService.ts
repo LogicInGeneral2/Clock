@@ -20,6 +20,7 @@ export async function getMosqueData() {
     day_of_month: row.day_of_month,
     sunrise_start: row.fajr_start, 
     fajr: { start: row.fajr_start, congregation_start: row.fajr_start },
+    syuruk: { start: row.syuruk_start, congregation_start: row.syuruk_start },
     zuhr: { start: row.zuhr_start, congregation_start: row.zuhr_start },
     asr: { start: row.asr_start, congregation_start: row.asr_start },
     maghrib: { start: row.maghrib_start, congregation_start: row.maghrib_start },

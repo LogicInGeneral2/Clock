@@ -33,24 +33,22 @@ export default function Clock({ darkMode = false }: Readonly<{ darkMode?: boolea
       const minute = currentTime.minute()
       const second = currentTime.second()
 
-      // Enhanced hourly chime logic
+      // Hourly chime logic
       const isOnTheHour = minute === 0 && second === 0
-
-      if (
-        isOnTheHour &&
-        hour >= 5 &&
-        hour <= 23 &&
-        lastHourRef.current !== hour
-      ) {
-        console.log(`Hourly chime triggered at ${hour}:00`)
+      if (isOnTheHour && hour >= 5 && hour <= 23 && lastHourRef.current !== hour) {
         lastHourRef.current = hour
 
-        const randomAudio = Math.floor(Math.random() * 8) + 1
-        playAudioWithPriority(`/audio/${randomAudio}.mp3`, "hourly", 0.5).catch(
-          (error) => {
-            console.error("Failed to play hourly chime:", error)
-          },
-        )
+        let audioPath = ""
+        if (hour === 9) {
+          audioPath = "/audio/9am.mp3"
+        } else if (hour === 11) {
+          audioPath = "/audio/11am.mp3"
+        } else {
+          const randomAudio = Math.floor(Math.random() * 8) + 1
+          audioPath = `/audio/${randomAudio}.mp3`
+        }
+
+        playAudioWithPriority(audioPath, "hourly", 0.5).catch((err) => console.error(err))
       }
 
       // Reset hour tracking at start of new hour
@@ -88,6 +86,8 @@ export default function Clock({ darkMode = false }: Readonly<{ darkMode?: boolea
       window.removeEventListener("blur", handleBlur)
     }
   }, [])
+
+  // Add bg-white/10 backdrop-blur-md border border-white/20 text-white shadow-lg
 
   return (
     <div

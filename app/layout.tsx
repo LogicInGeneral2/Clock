@@ -1,3 +1,4 @@
+import ClientLogger from "@/components/ClientLogger/ClientLogger"
 import "./globals.css"
 import { Inter } from "next/font/google"
 
@@ -35,6 +36,7 @@ export default function RootLayout({
       <body
         className={`${inter.className} bg-mosqueGreen min-w-full min-h-screen`}
       >
+        <ClientLogger/>
         {children}
       </body>
     </html>

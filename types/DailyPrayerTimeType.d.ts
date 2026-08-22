@@ -4,6 +4,7 @@ export interface DailyPrayerTime {
   day_of_month: string
   sunrise_start: string
   fajr: PrayerTime
+  syuruk: PrayerTime
   zuhr: PrayerTime
   asr: PrayerTime
   maghrib: PrayerTime

@@ -51,6 +51,11 @@ export default function PrayerTimes({
       tomorrow: tomorrow.fajr,
     },
     {
+      label: "Syuruk",
+      data: today.syuruk,
+      tomorrow: tomorrow.syuruk,
+    },
+    {
       label: "Zuhr",
       data: today.zuhr,
       tomorrow: tomorrow.zuhr,
@@ -96,7 +101,6 @@ export default function PrayerTimes({
 
     audioIntervalRef.current = setInterval(() => {
       const currentTime = moment()
-      const isFriday = currentTime.day() === 4
 
       PrayerTimesArray.forEach((prayer, index) => {
         try {
@@ -104,6 +108,17 @@ export default function PrayerTimes({
             prayer.data.congregation_start,
             index,
           )
+
+          // SYURUK SPECIFIC LOGIC
+          if (prayer.label === "Syuruk") {
+            const dhuhaTime = prayerTime.clone().add(30, "minutes")
+            const dhuhaKey = createTimingKey("Dhuha", "main", dhuhaTime)
+            if (currentTime.isSame(dhuhaTime, "second") && !lastTriggeredRef.current.has(dhuhaKey)) {
+              lastTriggeredRef.current.add(dhuhaKey)
+              playAudioWithPriority("/audio/dhuha.mp3", "prayer")
+            }
+            return // Skip standard prePrayer/prayer logic for Syuruk
+          }
 
           // 20 minutes before prayer
           const prePrayerTime = prayerTime.clone().subtract(20, "minutes")
@@ -153,41 +168,24 @@ export default function PrayerTimes({
 
           // 60 minutes after prayer (for Isha only)
           if (prayer.label === "Isha") {
-            const postPrayerTime = prayerTime.clone().add(60, "minutes")
-            const postPrayerKey = createTimingKey(
-              prayer.label,
-              "post",
-              postPrayerTime,
-            )
-
-            if (
-              currentTime.isSame(postPrayerTime, "second") &&
-              !lastTriggeredRef.current.has(postPrayerKey)
-            ) {
-              console.log(
-                `Post-prayer audio triggered for ${prayer.label} (${
-                  isFriday ? "Friday" : "Everyday"
-                })`,
-              )
-              lastTriggeredRef.current.add(postPrayerKey)
-              const audioPath = isFriday
-                ? "/audio/friday.mp3"
-                : "/audio/everyday.mp3"
-              playAudioWithPriority(audioPath, "postPrayer").catch((error) => {
-                console.error(
-                  `Failed to play post-prayer audio for ${prayer.label}:`,
-                  error,
-                )
-              })
+            const postIshaTime = prayerTime.clone().add(60, "minutes")
+            const postIshaKey = createTimingKey("Isha", "post", postIshaTime)
+            if (currentTime.isSame(postIshaTime, "second") && !lastTriggeredRef.current.has(postIshaKey)) {
+              lastTriggeredRef.current.add(postIshaKey)
+              playAudioWithPriority("/audio/friday.mp3", "postPrayer")
             }
           }
         } catch (error) {
-          console.error(
-            `Error processing prayer time for ${prayer.label}:`,
-            error,
-          )
+          console.error(`Error processing ${prayer.label}:`, error)
         }
       })
+
+      // 11:00 PM EVERYDAY LOGIC
+      const everydayKey = createTimingKey("Everyday", "night", currentTime)
+      if (currentTime.hour() === 23 && currentTime.minute() === 0 && currentTime.second() === 0 && !lastTriggeredRef.current.has(everydayKey)) {
+        lastTriggeredRef.current.add(everydayKey)
+        playAudioWithPriority("/audio/everyday.mp3", "postPrayer")
+      }
 
       // Cleanup old triggered events (older than 2 minutes)
       const cutoffTime = currentTime.clone().subtract(2, "minutes")
