@@ -1,7 +1,7 @@
 "use client"
 
 import { useEffect, useState, useRef, useMemo } from "react"
-import { getCurrentPrayer } from "@/services/PrayerTimeService"
+import { getCurrentPrayer, inferMomentTime } from "@/services/PrayerTimeService"
 import { DailyPrayerTime } from "@/types/DailyPrayerTimeType"
 import moment from "moment"
 import {
@@ -9,24 +9,6 @@ import {
   playAudioWithPriority,
 } from "@/services/audio"
 
-// 1. Moved outside the component to prevent unnecessary re-creations and exhaustive-deps warnings
-const inferMomentTime = (
-  time: string,
-  prayerIndex: number,
-): moment.Moment => {
-  const parsedTime = moment(time, ["h:mm", "hh:mm"])
-  if (prayerIndex === 0) {
-    // Fajr: Assume AM
-    return parsedTime.hour() >= 0 && parsedTime.hour() < 12
-      ? parsedTime
-      : parsedTime.subtract(12, "hours")
-  } else {
-    // Other prayers: Assume PM
-    return parsedTime.hour() < 12 ? parsedTime.add(12, "hours") : parsedTime
-  }
-}
-
-// 2. Moved outside the component
 const createTimingKey = (
   prayerLabel: string,
   type: string,
@@ -43,7 +25,6 @@ export default function PrayerTimes({
   tomorrow: DailyPrayerTime
 }>) {
   
-  // 3. Wrapped in useMemo so the array reference remains stable across renders
   const PrayerTimesArray = useMemo(() => [
     {
       label: "Fajr",
