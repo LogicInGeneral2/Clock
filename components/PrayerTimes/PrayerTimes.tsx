@@ -117,7 +117,7 @@ export default function PrayerTimes({
               lastTriggeredRef.current.add(dhuhaKey)
               playAudioWithPriority("/audio/dhuha.mp3", "prayer")
             }
-            return // Skip standard prePrayer/prayer logic for Syuruk
+            return
           }
 
           // 20 minutes before prayer
@@ -218,7 +218,7 @@ export default function PrayerTimes({
       }
       cleanupAudio()
     }
-  }, [today, PrayerTimesArray]) // 4. Added PrayerTimesArray to the dependency array
+  }, [today, PrayerTimesArray])
 
   return (
     <table className="text-white mx-auto table-auto border-collapse border-none w-full">

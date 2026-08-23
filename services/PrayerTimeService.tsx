@@ -1,92 +1,78 @@
 import { DailyPrayerTime } from "@/types/DailyPrayerTimeType"
 import moment from "moment"
 
-// Helper function to infer AM/PM based on prayer type
-function inferMomentTime(time: string, prayerIndex: number): moment.Moment {
+// This is required because the CSV uses 12-hour formatting without AM/PM
+export function inferMomentTime(time: string, prayerIndex: number): moment.Moment {
   const parsedTime = moment(time, ["h:mm", "hh:mm"])
-  // Assign AM/PM based on typical prayer times
-  if (prayerIndex === 0) {
-    // Fajr: Assume AM (early morning)
+  
+  // Index 0 (Fajr) and 1 (Syuruk) are AM
+  if (prayerIndex <= 1) {
     return parsedTime.hour() >= 0 && parsedTime.hour() < 12
       ? parsedTime
       : parsedTime.subtract(12, "hours")
   } else {
-    // Zuhr, Asr, Maghrib, Isha: Assume PM (midday to evening)
+    // Index 2+ (Zuhr onwards) are PM
     return parsedTime.hour() < 12 ? parsedTime.add(12, "hours") : parsedTime
+  }
+}
+
+export function getCurrentPrayer(today: DailyPrayerTime) {
+  const currentTime = moment()
+  const congregationTimes = [
+    today.fajr.congregation_start,
+    today.syuruk.congregation_start,
+    today.zuhr.congregation_start,
+    today.asr.congregation_start,
+    today.maghrib.congregation_start,
+    today.isha.congregation_start,
+  ]
+  const prayerNames = ["Fajr", "Syuruk", "Zuhr", "Asr", "Maghrib", "Isha"]
+
+  let currentPrayerIndex = -1;
+
+  // Clean, chronological check
+  for (let i = 0; i < congregationTimes.length; i++) {
+    const prayerTime = inferMomentTime(congregationTimes[i], i)
+    if (prayerTime.isSameOrBefore(currentTime)) {
+      currentPrayerIndex = i;
+    } else {
+      // Since prayers are chronological, if this one is in the future, we stop checking
+      break; 
+    }
+  }
+
+  return {
+    prayerIndex: currentPrayerIndex,
+    prayerName: currentPrayerIndex >= 0 ? prayerNames[currentPrayerIndex] : "None",
   }
 }
 
 export function getNextPrayer(today: DailyPrayerTime) {
   const currentTime = moment()
-
-  const todaysTimes = [
+  const congregationTimes = [
     today.fajr.congregation_start,
+    today.syuruk.congregation_start,
     today.zuhr.congregation_start,
     today.asr.congregation_start,
     today.maghrib.congregation_start,
     today.isha.congregation_start,
   ]
 
-  let nextPrayertime = {
+  let nextPrayer = {
     today: false,
     prayerIndex: 0,
   }
 
-  todaysTimes.forEach((time, index) => {
-    const prayerTime = inferMomentTime(time, index)
-    if (currentTime.isBefore(prayerTime) && !nextPrayertime.today) {
-      nextPrayertime = {
+  for (let i = 0; i < congregationTimes.length; i++) {
+    const prayerTime = inferMomentTime(congregationTimes[i], i)
+    if (currentTime.isBefore(prayerTime)) {
+      nextPrayer = {
         today: true,
-        prayerIndex: index,
+        prayerIndex: i,
       }
+      break;
     }
-  })
-
-  return nextPrayertime
-}
-
-export function getCurrentPrayer(today: DailyPrayerTime) {
-  const currentTime = moment()
-  console.log(`Current time: ${currentTime.format("h:mm A")}`)
-
-  const congregationTimes = [
-    today.fajr.congregation_start,
-    today.zuhr.congregation_start,
-    today.asr.congregation_start,
-    today.maghrib.congregation_start,
-    today.isha.congregation_start,
-  ]
-  const prayerNames = ["Fajr", "Zuhr", "Asr", "Maghrib", "Isha"]
-
-  let currentPrayer = {
-    prayerIndex: -1,
-    prayerName: "None",
   }
 
-  // Track the most recent prayer
-  let mostRecentPrayer = { prayerIndex: -1, prayerTime: moment(0) }
-
-  congregationTimes.forEach((time, index) => {
-    const prayerTime = inferMomentTime(time, index)
-    console.log(
-      `Prayer: ${prayerNames[index]}, Time: ${prayerTime.format("h:mm A")}`,
-    )
-
-    // Check if prayer time is before or at current time
-    if (prayerTime.isSameOrBefore(currentTime)) {
-      // Update if this prayer is more recent than the current most recent
-      if (prayerTime.isAfter(mostRecentPrayer.prayerTime)) {
-        mostRecentPrayer = { prayerIndex: index, prayerTime }
-        currentPrayer = {
-          prayerIndex: index,
-          prayerName: prayerNames[index],
-        }
-      }
-    }
-  })
-
-  console.log(
-    `Current prayer: ${currentPrayer.prayerName} (Index: ${currentPrayer.prayerIndex})`,
-  )
-  return currentPrayer
+  return nextPrayer
 }

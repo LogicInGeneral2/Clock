@@ -1,0 +1,950 @@
+[2026-08-23T05:33:53.958Z] [INFO] Initializing enhanced audio system...
+[2026-08-23T05:33:53.960Z] [INFO] Setting up prayer time monitoring...
+[2026-08-23T05:33:53.960Z] [INFO] Initializing enhanced audio system...
+[2026-08-23T05:33:53.961Z] [INFO] Setting up prayer time monitoring...
+[2026-08-23T05:33:53.961Z] [INFO] scope is:  http://localhost:3000/
+[2026-08-23T05:33:54.053Z] [INFO] scope is:  http://localhost:3000/
+[2026-08-23T05:33:54.054Z] [ERROR] Failed to load silent audio: Decoding audio data failed.
+[2026-08-23T05:33:54.091Z] [INFO] [Fast Refresh] rebuilding
+[2026-08-23T05:33:59.380Z] [INFO] Window lost focus
+[2026-08-23T05:34:06.255Z] [INFO] [Fast Refresh] rebuilding
+[2026-08-23T05:34:06.318Z] [INFO] Current time: 1:34 PM
+[2026-08-23T05:34:06.324Z] [INFO] Prayer: Fajr, Time: 6:01 AM
+[2026-08-23T05:34:06.333Z] [INFO] Prayer: Zuhr, Time: 1:19 PM
+[2026-08-23T05:34:06.333Z] [INFO] Prayer: Asr, Time: 4:32 PM
+[2026-08-23T05:34:06.334Z] [INFO] Prayer: Maghrib, Time: 7:24 PM
+[2026-08-23T05:34:06.338Z] [INFO] Prayer: Isha, Time: 8:35 PM
+[2026-08-23T05:34:06.339Z] [INFO] Current prayer: Zuhr (Index: 1)
+[2026-08-23T05:34:06.343Z] [INFO] Current time: 1:34 PM
+[2026-08-23T05:34:06.348Z] [INFO] Prayer: Fajr, Time: 6:01 AM
+[2026-08-23T05:34:06.348Z] [INFO] Prayer: Zuhr, Time: 1:19 PM
+[2026-08-23T05:34:06.349Z] [INFO] Prayer: Asr, Time: 4:32 PM
+[2026-08-23T05:34:06.357Z] [INFO] Prayer: Maghrib, Time: 7:24 PM
+[2026-08-23T05:34:06.358Z] [INFO] Prayer: Isha, Time: 8:35 PM
+[2026-08-23T05:34:06.358Z] [INFO] Current prayer: Zuhr (Index: 1)
+[2026-08-23T05:34:06.362Z] [INFO] Cleaning up prayer time monitoring...
+[2026-08-23T05:34:06.362Z] [INFO] Cleaning up audio resources...
+[2026-08-23T05:34:06.365Z] [INFO] Setting up prayer time monitoring...
+[2026-08-23T05:34:11.879Z] [INFO] Window gained focus
+[2026-08-23T05:34:12.282Z] [INFO] Initializing enhanced audio system...
+[2026-08-23T05:34:12.290Z] [INFO] Setting up prayer time monitoring...
+[2026-08-23T05:34:12.297Z] [INFO] Initializing enhanced audio system...
+[2026-08-23T05:34:12.300Z] [INFO] Setting up prayer time monitoring...
+[2026-08-23T05:34:12.307Z] [ERROR] Failed to load silent audio: Decoding audio data failed.
+[2026-08-23T05:34:12.322Z] [INFO] scope is:  http://localhost:3000/
+[2026-08-23T05:34:12.323Z] [INFO] scope is:  http://localhost:3000/
+[2026-08-23T05:34:13.463Z] [INFO] Initializing enhanced audio system...
+[2026-08-23T05:34:13.469Z] [INFO] Setting up prayer time monitoring...
+[2026-08-23T05:34:13.476Z] [INFO] Initializing enhanced audio system...
+[2026-08-23T05:34:13.479Z] [INFO] Setting up prayer time monitoring...
+[2026-08-23T05:34:13.491Z] [INFO] scope is:  http://localhost:3000/
+[2026-08-23T05:34:13.504Z] [INFO] scope is:  http://localhost:3000/
+[2026-08-23T05:34:13.504Z] [ERROR] Failed to load silent audio: Decoding audio data failed.
+[2026-08-23T05:34:15.503Z] [INFO] Window lost focus
+[2026-08-23T05:34:30.143Z] [INFO] [Fast Refresh] rebuilding
+[2026-08-23T05:34:30.152Z] [INFO] Current time: 1:34 PM
+[2026-08-23T05:34:30.152Z] [INFO] Prayer: Fajr, Time: 6:01 AM
+[2026-08-23T05:34:30.153Z] [INFO] Prayer: Zuhr, Time: 1:19 PM
+[2026-08-23T05:34:30.153Z] [INFO] Prayer: Asr, Time: 4:32 PM
+[2026-08-23T05:34:30.154Z] [INFO] Prayer: Maghrib, Time: 7:24 PM
+[2026-08-23T05:34:30.154Z] [INFO] Prayer: Isha, Time: 8:35 PM
+[2026-08-23T05:34:30.160Z] [INFO] Current prayer: Zuhr (Index: 1)
+[2026-08-23T05:34:30.161Z] [INFO] Current time: 1:34 PM
+[2026-08-23T05:34:30.165Z] [INFO] Prayer: Fajr, Time: 6:01 AM
+[2026-08-23T05:34:30.165Z] [INFO] Prayer: Zuhr, Time: 1:19 PM
+[2026-08-23T05:34:30.166Z] [INFO] Prayer: Asr, Time: 4:32 PM
+[2026-08-23T05:34:30.166Z] [INFO] Prayer: Maghrib, Time: 7:24 PM
+[2026-08-23T05:34:30.170Z] [INFO] Prayer: Isha, Time: 8:35 PM
+[2026-08-23T05:34:30.173Z] [INFO] Current prayer: Zuhr (Index: 1)
+[2026-08-23T05:34:30.173Z] [INFO] Cleaning up prayer time monitoring...
+[2026-08-23T05:34:30.176Z] [INFO] Cleaning up audio resources...
+[2026-08-23T05:34:30.176Z] [INFO] Setting up prayer time monitoring...
+[2026-08-23T05:34:30.355Z] [INFO] [Fast Refresh] rebuilding
+[2026-08-23T05:35:00.710Z] [INFO] Current time: 1:35 PM
+[2026-08-23T05:35:00.712Z] [INFO] Prayer: Fajr, Time: 6:01 AM
+[2026-08-23T05:35:00.713Z] [INFO] [Fast Refresh] rebuilding
+[2026-08-23T05:35:00.719Z] [INFO] Prayer: Zuhr, Time: 1:19 PM
+[2026-08-23T05:35:00.720Z] [INFO] Prayer: Asr, Time: 4:32 PM
+[2026-08-23T05:35:00.722Z] [INFO] Prayer: Maghrib, Time: 7:24 PM
+[2026-08-23T05:35:00.726Z] [INFO] Prayer: Isha, Time: 8:35 PM
+[2026-08-23T05:35:00.730Z] [INFO] Current prayer: Zuhr (Index: 1)
+[2026-08-23T05:35:00.732Z] [INFO] Current time: 1:35 PM
+[2026-08-23T05:35:00.737Z] [INFO] Prayer: Fajr, Time: 6:01 AM
+[2026-08-23T05:35:00.738Z] [INFO] Prayer: Zuhr, Time: 1:19 PM
+[2026-08-23T05:35:00.739Z] [INFO] Prayer: Asr, Time: 4:32 PM
+[2026-08-23T05:35:00.743Z] [INFO] Prayer: Maghrib, Time: 7:24 PM
+[2026-08-23T05:35:00.748Z] [INFO] Prayer: Isha, Time: 8:35 PM
+[2026-08-23T05:35:00.749Z] [INFO] Current prayer: Zuhr (Index: 1)
+[2026-08-23T05:35:00.753Z] [INFO] Cleaning up prayer time monitoring...
+[2026-08-23T05:35:00.755Z] [INFO] Cleaning up audio resources...
+[2026-08-23T05:35:00.756Z] [INFO] Setting up prayer time monitoring...
+[2026-08-23T05:35:00.800Z] [INFO] Current time: 1:35 PM
+[2026-08-23T05:35:00.806Z] [INFO] Prayer: Fajr, Time: 6:01 AM
+[2026-08-23T05:35:00.813Z] [INFO] Prayer: Zuhr, Time: 1:19 PM
+[2026-08-23T05:35:00.815Z] [INFO] Prayer: Asr, Time: 4:32 PM
+[2026-08-23T05:35:00.822Z] [INFO] Prayer: Maghrib, Time: 7:24 PM
+[2026-08-23T05:35:00.823Z] [INFO] Prayer: Isha, Time: 8:35 PM
+[2026-08-23T05:35:00.829Z] [INFO] Current prayer: Zuhr (Index: 1)
+[2026-08-23T05:35:00.830Z] [INFO] Current time: 1:35 PM
+[2026-08-23T05:35:00.835Z] [INFO] Prayer: Fajr, Time: 6:01 AM
+[2026-08-23T05:35:00.836Z] [INFO] Prayer: Zuhr, Time: 1:19 PM
+[2026-08-23T05:35:00.841Z] [INFO] Prayer: Asr, Time: 4:32 PM
+[2026-08-23T05:35:00.842Z] [INFO] Prayer: Maghrib, Time: 7:24 PM
+[2026-08-23T05:35:00.846Z] [INFO] Prayer: Isha, Time: 8:35 PM
+[2026-08-23T05:35:00.848Z] [INFO] Current prayer: Zuhr (Index: 1)
+[2026-08-23T05:35:00.851Z] [INFO] Cleaning up prayer time monitoring...
+[2026-08-23T05:35:00.855Z] [INFO] Cleaning up audio resources...
+[2026-08-23T05:35:00.856Z] [INFO] Setting up prayer time monitoring...
+[2026-08-23T05:35:17.483Z] [INFO] [Fast Refresh] rebuilding
+[2026-08-23T05:35:17.492Z] [INFO] Current time: 1:35 PM
+[2026-08-23T05:35:17.493Z] [INFO] Prayer: Fajr, Time: 6:01 AM
+[2026-08-23T05:35:17.493Z] [INFO] Prayer: Zuhr, Time: 1:19 PM
+[2026-08-23T05:35:17.493Z] [INFO] Prayer: Asr, Time: 4:32 PM
+[2026-08-23T05:35:17.494Z] [INFO] Prayer: Maghrib, Time: 7:24 PM
+[2026-08-23T05:35:17.494Z] [INFO] Prayer: Isha, Time: 8:35 PM
+[2026-08-23T05:35:17.501Z] [INFO] Current prayer: Zuhr (Index: 1)
+[2026-08-23T05:35:17.501Z] [INFO] Current time: 1:35 PM
+[2026-08-23T05:35:17.502Z] [INFO] Prayer: Fajr, Time: 6:01 AM
+[2026-08-23T05:35:17.506Z] [INFO] Prayer: Zuhr, Time: 1:19 PM
+[2026-08-23T05:35:17.507Z] [INFO] Prayer: Asr, Time: 4:32 PM
+[2026-08-23T05:35:17.507Z] [INFO] Prayer: Maghrib, Time: 7:24 PM
+[2026-08-23T05:35:17.510Z] [INFO] Prayer: Isha, Time: 8:35 PM
+[2026-08-23T05:35:17.513Z] [INFO] Current prayer: Zuhr (Index: 1)
+[2026-08-23T05:35:17.514Z] [INFO] Cleaning up prayer time monitoring...
+[2026-08-23T05:35:17.517Z] [INFO] Cleaning up audio resources...
+[2026-08-23T05:35:17.517Z] [INFO] Setting up prayer time monitoring...
+[2026-08-23T05:35:17.570Z] [INFO] Current time: 1:35 PM
+[2026-08-23T05:35:17.581Z] [INFO] Prayer: Fajr, Time: 6:01 AM
+[2026-08-23T05:35:17.582Z] [INFO] Prayer: Zuhr, Time: 1:19 PM
+[2026-08-23T05:35:17.582Z] [INFO] Prayer: Asr, Time: 4:32 PM
+[2026-08-23T05:35:17.583Z] [INFO] Prayer: Maghrib, Time: 7:24 PM
+[2026-08-23T05:35:17.589Z] [INFO] Prayer: Isha, Time: 8:35 PM
+[2026-08-23T05:35:17.589Z] [INFO] Current prayer: Zuhr (Index: 1)
+[2026-08-23T05:35:17.596Z] [INFO] Current time: 1:35 PM
+[2026-08-23T05:35:17.597Z] [INFO] Prayer: Fajr, Time: 6:01 AM
+[2026-08-23T05:35:17.597Z] [INFO] Prayer: Zuhr, Time: 1:19 PM
+[2026-08-23T05:35:17.598Z] [INFO] Prayer: Asr, Time: 4:32 PM
+[2026-08-23T05:35:17.602Z] [INFO] Prayer: Maghrib, Time: 7:24 PM
+[2026-08-23T05:35:17.606Z] [INFO] Prayer: Isha, Time: 8:35 PM
+[2026-08-23T05:35:17.606Z] [INFO] Current prayer: Zuhr (Index: 1)
+[2026-08-23T05:35:17.609Z] [INFO] Cleaning up prayer time monitoring...
+[2026-08-23T05:35:17.610Z] [INFO] Cleaning up audio resources...
+[2026-08-23T05:35:17.610Z] [INFO] Setting up prayer time monitoring...
+[2026-08-23T05:35:19.467Z] [INFO] [Fast Refresh] rebuilding
+[2026-08-23T05:35:19.502Z] [INFO] Current time: 1:35 PM
+[2026-08-23T05:35:19.507Z] [INFO] Prayer: Fajr, Time: 6:01 AM
+[2026-08-23T05:35:19.515Z] [INFO] Prayer: Zuhr, Time: 1:19 PM
+[2026-08-23T05:35:19.516Z] [INFO] Prayer: Asr, Time: 4:32 PM
+[2026-08-23T05:35:19.516Z] [INFO] Prayer: Maghrib, Time: 7:24 PM
+[2026-08-23T05:35:19.517Z] [INFO] Prayer: Isha, Time: 8:35 PM
+[2026-08-23T05:35:19.521Z] [INFO] Current prayer: Zuhr (Index: 1)
+[2026-08-23T05:35:19.525Z] [INFO] Current time: 1:35 PM
+[2026-08-23T05:35:19.527Z] [INFO] Prayer: Fajr, Time: 6:01 AM
+[2026-08-23T05:35:19.533Z] [INFO] Prayer: Zuhr, Time: 1:19 PM
+[2026-08-23T05:35:19.534Z] [INFO] Prayer: Asr, Time: 4:32 PM
+[2026-08-23T05:35:19.534Z] [INFO] Prayer: Maghrib, Time: 7:24 PM
+[2026-08-23T05:35:19.535Z] [INFO] Prayer: Isha, Time: 8:35 PM
+[2026-08-23T05:35:19.539Z] [INFO] Current prayer: Zuhr (Index: 1)
+[2026-08-23T05:35:19.540Z] [INFO] Cleaning up prayer time monitoring...
+[2026-08-23T05:35:19.543Z] [INFO] Cleaning up audio resources...
+[2026-08-23T05:35:19.543Z] [INFO] Setting up prayer time monitoring...
+[2026-08-23T05:36:19.532Z] [INFO] Current time: 1:36 PM
+[2026-08-23T05:36:19.541Z] [INFO] Prayer: Fajr, Time: 6:01 AM
+[2026-08-23T05:36:19.542Z] [INFO] Prayer: Zuhr, Time: 1:19 PM
+[2026-08-23T05:36:19.544Z] [INFO] Prayer: Asr, Time: 4:32 PM
+[2026-08-23T05:36:19.545Z] [INFO] Prayer: Maghrib, Time: 7:24 PM
+[2026-08-23T05:36:19.549Z] [INFO] Prayer: Isha, Time: 8:35 PM
+[2026-08-23T05:36:19.556Z] [INFO] Current prayer: Zuhr (Index: 1)
+[2026-08-23T05:36:19.562Z] [INFO] Current time: 1:36 PM
+[2026-08-23T05:36:19.564Z] [INFO] Prayer: Fajr, Time: 6:01 AM
+[2026-08-23T05:36:19.565Z] [INFO] Prayer: Zuhr, Time: 1:19 PM
+[2026-08-23T05:36:19.567Z] [INFO] Prayer: Asr, Time: 4:32 PM
+[2026-08-23T05:36:19.568Z] [INFO] Prayer: Maghrib, Time: 7:24 PM
+[2026-08-23T05:36:19.576Z] [INFO] Prayer: Isha, Time: 8:35 PM
+[2026-08-23T05:36:19.577Z] [INFO] Current prayer: Zuhr (Index: 1)
+[2026-08-23T05:36:19.584Z] [INFO] Current time: 1:36 PM
+[2026-08-23T05:36:19.585Z] [INFO] Prayer: Fajr, Time: 6:01 AM
+[2026-08-23T05:36:19.587Z] [INFO] Prayer: Zuhr, Time: 1:19 PM
+[2026-08-23T05:36:19.588Z] [INFO] Prayer: Asr, Time: 4:32 PM
+[2026-08-23T05:36:19.592Z] [INFO] Prayer: Maghrib, Time: 7:24 PM
+[2026-08-23T05:36:19.596Z] [INFO] Prayer: Isha, Time: 8:35 PM
+[2026-08-23T05:36:19.600Z] [INFO] Current prayer: Zuhr (Index: 1)
+[2026-08-23T05:37:12.043Z] [INFO] Window gained focus
+[2026-08-23T05:37:12.133Z] [INFO] Window lost focus
+[2026-08-23T05:37:20.222Z] [INFO] Current time: 1:37 PM
+[2026-08-23T05:37:20.228Z] [INFO] Prayer: Fajr, Time: 6:01 AM
+[2026-08-23T05:37:20.233Z] [INFO] Prayer: Zuhr, Time: 1:19 PM
+[2026-08-23T05:37:20.235Z] [INFO] Prayer: Asr, Time: 4:32 PM
+[2026-08-23T05:37:20.236Z] [INFO] Prayer: Maghrib, Time: 7:24 PM
+[2026-08-23T05:37:20.241Z] [INFO] Prayer: Isha, Time: 8:35 PM
+[2026-08-23T05:37:20.242Z] [INFO] Current prayer: Zuhr (Index: 1)
+[2026-08-23T05:37:20.248Z] [INFO] Current time: 1:37 PM
+[2026-08-23T05:37:20.249Z] [INFO] Prayer: Fajr, Time: 6:01 AM
+[2026-08-23T05:37:20.254Z] [INFO] Prayer: Zuhr, Time: 1:19 PM
+[2026-08-23T05:37:20.256Z] [INFO] Prayer: Asr, Time: 4:32 PM
+[2026-08-23T05:37:20.257Z] [INFO] Prayer: Maghrib, Time: 7:24 PM
+[2026-08-23T05:37:20.262Z] [INFO] Prayer: Isha, Time: 8:35 PM
+[2026-08-23T05:37:20.263Z] [INFO] Current prayer: Zuhr (Index: 1)
+[2026-08-23T05:37:20.267Z] [INFO] Current time: 1:37 PM
+[2026-08-23T05:37:20.272Z] [INFO] Prayer: Fajr, Time: 6:01 AM
+[2026-08-23T05:37:20.273Z] [INFO] Prayer: Zuhr, Time: 1:19 PM
+[2026-08-23T05:37:20.275Z] [INFO] Prayer: Asr, Time: 4:32 PM
+[2026-08-23T05:37:20.279Z] [INFO] Prayer: Maghrib, Time: 7:24 PM
+[2026-08-23T05:37:20.280Z] [INFO] Prayer: Isha, Time: 8:35 PM
+[2026-08-23T05:37:20.284Z] [INFO] Current prayer: Zuhr (Index: 1)
+[2026-08-23T05:38:20.244Z] [INFO] Current time: 1:38 PM
+[2026-08-23T05:38:20.247Z] [INFO] Prayer: Fajr, Time: 6:01 AM
+[2026-08-23T05:38:20.253Z] [INFO] Prayer: Zuhr, Time: 1:19 PM
+[2026-08-23T05:38:20.255Z] [INFO] Prayer: Asr, Time: 4:32 PM
+[2026-08-23T05:38:20.256Z] [INFO] Prayer: Maghrib, Time: 7:24 PM
+[2026-08-23T05:38:20.261Z] [INFO] Prayer: Isha, Time: 8:35 PM
+[2026-08-23T05:38:20.266Z] [INFO] Current prayer: Zuhr (Index: 1)
+[2026-08-23T05:38:20.267Z] [INFO] Current time: 1:38 PM
+[2026-08-23T05:38:20.273Z] [INFO] Prayer: Fajr, Time: 6:01 AM
+[2026-08-23T05:38:20.274Z] [INFO] Prayer: Zuhr, Time: 1:19 PM
+[2026-08-23T05:38:20.276Z] [INFO] Prayer: Asr, Time: 4:32 PM
+[2026-08-23T05:38:20.281Z] [INFO] Prayer: Maghrib, Time: 7:24 PM
+[2026-08-23T05:38:20.285Z] [INFO] Prayer: Isha, Time: 8:35 PM
+[2026-08-23T05:38:20.287Z] [INFO] Current prayer: Zuhr (Index: 1)
+[2026-08-23T05:38:20.292Z] [INFO] Current time: 1:38 PM
+[2026-08-23T05:38:20.293Z] [INFO] Prayer: Fajr, Time: 6:01 AM
+[2026-08-23T05:38:20.295Z] [INFO] Prayer: Zuhr, Time: 1:19 PM
+[2026-08-23T05:38:20.299Z] [INFO] Prayer: Asr, Time: 4:32 PM
+[2026-08-23T05:38:20.304Z] [INFO] Prayer: Maghrib, Time: 7:24 PM
+[2026-08-23T05:38:20.305Z] [INFO] Prayer: Isha, Time: 8:35 PM
+[2026-08-23T05:38:20.309Z] [INFO] Current prayer: Zuhr (Index: 1)
+[2026-08-23T05:39:20.229Z] [INFO] Current time: 1:39 PM
+[2026-08-23T05:39:20.235Z] [INFO] Prayer: Fajr, Time: 6:01 AM
+[2026-08-23T05:39:20.236Z] [INFO] Prayer: Zuhr, Time: 1:19 PM
+[2026-08-23T05:39:20.238Z] [INFO] Prayer: Asr, Time: 4:32 PM
+[2026-08-23T05:39:20.242Z] [INFO] Prayer: Maghrib, Time: 7:24 PM
+[2026-08-23T05:39:20.244Z] [INFO] Prayer: Isha, Time: 8:35 PM
+[2026-08-23T05:39:20.248Z] [INFO] Current prayer: Zuhr (Index: 1)
+[2026-08-23T05:39:20.253Z] [INFO] Current time: 1:39 PM
+[2026-08-23T05:39:20.255Z] [INFO] Prayer: Fajr, Time: 6:01 AM
+[2026-08-23T05:39:20.256Z] [INFO] Prayer: Zuhr, Time: 1:19 PM
+[2026-08-23T05:39:20.261Z] [INFO] Prayer: Asr, Time: 4:32 PM
+[2026-08-23T05:39:20.263Z] [INFO] Prayer: Maghrib, Time: 7:24 PM
+[2026-08-23T05:39:20.268Z] [INFO] Prayer: Isha, Time: 8:35 PM
+[2026-08-23T05:39:20.269Z] [INFO] Current prayer: Zuhr (Index: 1)
+[2026-08-23T05:39:20.274Z] [INFO] Current time: 1:39 PM
+[2026-08-23T05:39:20.276Z] [INFO] Prayer: Fajr, Time: 6:01 AM
+[2026-08-23T05:39:20.281Z] [INFO] Prayer: Zuhr, Time: 1:19 PM
+[2026-08-23T05:39:20.282Z] [INFO] Prayer: Asr, Time: 4:32 PM
+[2026-08-23T05:39:20.286Z] [INFO] Prayer: Maghrib, Time: 7:24 PM
+[2026-08-23T05:39:20.287Z] [INFO] Prayer: Isha, Time: 8:35 PM
+[2026-08-23T05:39:20.291Z] [INFO] Current prayer: Zuhr (Index: 1)
+[2026-08-23T05:40:20.219Z] [INFO] Current time: 1:40 PM
+[2026-08-23T05:40:20.226Z] [INFO] Prayer: Fajr, Time: 6:01 AM
+[2026-08-23T05:40:20.228Z] [INFO] Prayer: Zuhr, Time: 1:19 PM
+[2026-08-23T05:40:20.229Z] [INFO] Prayer: Asr, Time: 4:32 PM
+[2026-08-23T05:40:20.234Z] [INFO] Prayer: Maghrib, Time: 7:24 PM
+[2026-08-23T05:40:20.238Z] [INFO] Prayer: Isha, Time: 8:35 PM
+[2026-08-23T05:40:20.240Z] [INFO] Current prayer: Zuhr (Index: 1)
+[2026-08-23T05:40:20.246Z] [INFO] Current time: 1:40 PM
+[2026-08-23T05:40:20.247Z] [INFO] Prayer: Fajr, Time: 6:01 AM
+[2026-08-23T05:40:20.249Z] [INFO] Prayer: Zuhr, Time: 1:19 PM
+[2026-08-23T05:40:20.254Z] [INFO] Prayer: Asr, Time: 4:32 PM
+[2026-08-23T05:40:20.258Z] [INFO] Prayer: Maghrib, Time: 7:24 PM
+[2026-08-23T05:40:20.260Z] [INFO] Prayer: Isha, Time: 8:35 PM
+[2026-08-23T05:40:20.265Z] [INFO] Current prayer: Zuhr (Index: 1)
+[2026-08-23T05:40:20.266Z] [INFO] Current time: 1:40 PM
+[2026-08-23T05:40:20.268Z] [INFO] Prayer: Fajr, Time: 6:01 AM
+[2026-08-23T05:40:20.272Z] [INFO] Prayer: Zuhr, Time: 1:19 PM
+[2026-08-23T05:40:20.276Z] [INFO] Prayer: Asr, Time: 4:32 PM
+[2026-08-23T05:40:20.278Z] [INFO] Prayer: Maghrib, Time: 7:24 PM
+[2026-08-23T05:40:20.282Z] [INFO] Prayer: Isha, Time: 8:35 PM
+[2026-08-23T05:40:20.284Z] [INFO] Current prayer: Zuhr (Index: 1)
+[2026-08-23T05:41:28.186Z] [INFO] Initializing enhanced audio system...
+[2026-08-23T05:41:28.246Z] [INFO] Setting up prayer time monitoring...
+[2026-08-23T05:41:28.252Z] [INFO] Initializing enhanced audio system...
+[2026-08-23T05:41:28.255Z] [INFO] Setting up prayer time monitoring...
+[2026-08-23T05:41:28.326Z] [ERROR] Failed to load silent audio: Decoding audio data failed.
+[2026-08-23T05:41:28.326Z] [INFO] scope is:  http://localhost:3000/
+[2026-08-23T05:41:28.342Z] [INFO] scope is:  http://localhost:3000/
+[2026-08-23T05:41:35.388Z] [INFO] Window gained focus
+[2026-08-23T05:41:37.433Z] [INFO] Window lost focus
+[2026-08-23T05:41:41.385Z] [INFO] Window gained focus
+[2026-08-23T05:41:41.739Z] [INFO] Initializing enhanced audio system...
+[2026-08-23T05:41:41.747Z] [INFO] Setting up prayer time monitoring...
+[2026-08-23T05:41:41.753Z] [INFO] Initializing enhanced audio system...
+[2026-08-23T05:41:41.754Z] [INFO] Setting up prayer time monitoring...
+[2026-08-23T05:41:41.763Z] [ERROR] Failed to load silent audio: Decoding audio data failed.
+[2026-08-23T05:41:41.772Z] [INFO] scope is:  http://localhost:3000/
+[2026-08-23T05:41:41.772Z] [INFO] scope is:  http://localhost:3000/
+[2026-08-23T05:41:51.322Z] [INFO] Window lost focus
+[2026-08-23T05:41:54.562Z] [INFO] [Fast Refresh] rebuilding
+[2026-08-23T05:41:54.674Z] [INFO] Current time: 1:41 PM
+[2026-08-23T05:41:54.681Z] [INFO] Prayer: Fajr, Time: 6:01 AM
+[2026-08-23T05:41:54.682Z] [INFO] Prayer: Zuhr, Time: 1:19 PM
+[2026-08-23T05:41:54.683Z] [INFO] Prayer: Asr, Time: 4:32 PM
+[2026-08-23T05:41:54.683Z] [INFO] Prayer: Maghrib, Time: 7:24 PM
+[2026-08-23T05:41:54.684Z] [INFO] Prayer: Isha, Time: 8:35 PM
+[2026-08-23T05:41:54.684Z] [INFO] Current prayer: Zuhr (Index: 1)
+[2026-08-23T05:41:54.690Z] [INFO] Current time: 1:41 PM
+[2026-08-23T05:41:54.690Z] [INFO] Prayer: Fajr, Time: 6:01 AM
+[2026-08-23T05:41:54.694Z] [INFO] Prayer: Zuhr, Time: 1:19 PM
+[2026-08-23T05:41:54.695Z] [INFO] Prayer: Asr, Time: 4:32 PM
+[2026-08-23T05:41:54.695Z] [INFO] Prayer: Maghrib, Time: 7:24 PM
+[2026-08-23T05:41:54.695Z] [INFO] Prayer: Isha, Time: 8:35 PM
+[2026-08-23T05:41:54.700Z] [INFO] Current prayer: Zuhr (Index: 1)
+[2026-08-23T05:41:54.701Z] [INFO] Cleaning up prayer time monitoring...
+[2026-08-23T05:41:54.703Z] [INFO] Cleaning up audio resources...
+[2026-08-23T05:41:54.704Z] [INFO] Setting up prayer time monitoring...
+[2026-08-23T05:41:54.828Z] [INFO] [Fast Refresh] rebuilding
+[2026-08-23T05:41:55.157Z] [INFO] [Fast Refresh] rebuilding
+[2026-08-23T05:41:57.919Z] [INFO] Window gained focus
+[2026-08-23T05:41:58.348Z] [INFO] Initializing enhanced audio system...
+[2026-08-23T05:41:58.356Z] [INFO] Setting up prayer time monitoring...
+[2026-08-23T05:41:58.362Z] [INFO] Initializing enhanced audio system...
+[2026-08-23T05:41:58.365Z] [INFO] Setting up prayer time monitoring...
+[2026-08-23T05:41:58.378Z] [INFO] scope is:  http://localhost:3000/
+[2026-08-23T05:41:58.394Z] [INFO] scope is:  http://localhost:3000/
+[2026-08-23T05:41:58.395Z] [ERROR] Failed to load silent audio: Decoding audio data failed.
+[2026-08-23T05:42:14.472Z] [INFO] Window lost focus
+[2026-08-23T05:42:23.929Z] [INFO] [Fast Refresh] rebuilding
+[2026-08-23T05:42:23.938Z] [INFO] Current time: 1:42 PM
+[2026-08-23T05:42:23.939Z] [INFO] Prayer: Fajr, Time: 6:01 AM
+[2026-08-23T05:42:23.939Z] [INFO] Prayer: Zuhr, Time: 7:09 PM
+[2026-08-23T05:42:23.940Z] [INFO] Prayer: Asr, Time: 1:19 PM
+[2026-08-23T05:42:23.940Z] [INFO] Prayer: Maghrib, Time: 4:32 PM
+[2026-08-23T05:42:23.944Z] [INFO] Prayer: Isha, Time: 7:24 PM
+[2026-08-23T05:42:23.948Z] [INFO] Prayer: undefined, Time: 8:35 PM
+[2026-08-23T05:42:23.952Z] [INFO] Current prayer: Asr (Index: 2)
+[2026-08-23T05:42:23.952Z] [INFO] Current time: 1:42 PM
+[2026-08-23T05:42:23.952Z] [INFO] Prayer: Fajr, Time: 6:01 AM
+[2026-08-23T05:42:23.953Z] [INFO] Prayer: Zuhr, Time: 7:09 PM
+[2026-08-23T05:42:23.957Z] [INFO] Prayer: Asr, Time: 1:19 PM
+[2026-08-23T05:42:23.960Z] [INFO] Prayer: Maghrib, Time: 4:32 PM
+[2026-08-23T05:42:23.960Z] [INFO] Prayer: Isha, Time: 7:24 PM
+[2026-08-23T05:42:23.964Z] [INFO] Prayer: undefined, Time: 8:35 PM
+[2026-08-23T05:42:23.964Z] [INFO] Current prayer: Asr (Index: 2)
+[2026-08-23T05:42:23.965Z] [INFO] Cleaning up prayer time monitoring...
+[2026-08-23T05:42:23.967Z] [INFO] Cleaning up audio resources...
+[2026-08-23T05:42:23.969Z] [INFO] Setting up prayer time monitoring...
+[2026-08-23T05:42:24.067Z] [INFO] [Fast Refresh] rebuilding
+[2026-08-23T05:42:29.344Z] [INFO] [Fast Refresh] rebuilding
+[2026-08-23T05:42:29.349Z] [INFO] Current time: 1:42 PM
+[2026-08-23T05:42:29.351Z] [INFO] Prayer: Fajr, Time: 6:01 AM
+[2026-08-23T05:42:29.442Z] [INFO] Prayer: Syuruk, Time: 7:09 PM
+[2026-08-23T05:42:29.444Z] [INFO] Prayer: Zuhr, Time: 1:19 PM
+[2026-08-23T05:42:29.445Z] [INFO] Prayer: Asr, Time: 4:32 PM
+[2026-08-23T05:42:29.450Z] [INFO] Prayer: Isha, Time: 8:35 PM
+[2026-08-23T05:42:29.452Z] [INFO] Current prayer: Zuhr (Index: 2)
+[2026-08-23T05:42:29.453Z] [INFO] Prayer: Maghrib, Time: 7:24 PM
+[2026-08-23T05:42:29.460Z] [INFO] Current time: 1:42 PM
+[2026-08-23T05:42:29.461Z] [INFO] Prayer: Fajr, Time: 6:01 AM
+[2026-08-23T05:42:29.463Z] [INFO] Prayer: Syuruk, Time: 7:09 PM
+[2026-08-23T05:42:29.468Z] [INFO] Prayer: Zuhr, Time: 1:19 PM
+[2026-08-23T05:42:29.470Z] [INFO] Prayer: Asr, Time: 4:32 PM
+[2026-08-23T05:42:29.471Z] [INFO] Prayer: Maghrib, Time: 7:24 PM
+[2026-08-23T05:42:29.477Z] [INFO] Prayer: Isha, Time: 8:35 PM
+[2026-08-23T05:42:29.478Z] [INFO] Current prayer: Zuhr (Index: 2)
+[2026-08-23T05:42:29.480Z] [INFO] Cleaning up prayer time monitoring...
+[2026-08-23T05:42:29.484Z] [INFO] Cleaning up audio resources...
+[2026-08-23T05:42:29.486Z] [INFO] Setting up prayer time monitoring...
+[2026-08-23T05:42:29.487Z] [INFO] [Fast Refresh] rebuilding
+[2026-08-23T05:42:40.642Z] [INFO] Window gained focus
+[2026-08-23T05:42:41.011Z] [INFO] Initializing enhanced audio system...
+[2026-08-23T05:42:41.021Z] [INFO] Setting up prayer time monitoring...
+[2026-08-23T05:42:41.029Z] [INFO] Initializing enhanced audio system...
+[2026-08-23T05:42:41.031Z] [INFO] Setting up prayer time monitoring...
+[2026-08-23T05:42:41.039Z] [INFO] scope is:  http://localhost:3000/
+[2026-08-23T05:42:41.052Z] [INFO] scope is:  http://localhost:3000/
+[2026-08-23T05:42:41.054Z] [ERROR] Failed to load silent audio: Decoding audio data failed.
+[2026-08-23T05:42:49.395Z] [INFO] Window lost focus
+[2026-08-23T05:43:11.025Z] [INFO] AudioContext state check: suspended
+[2026-08-23T05:43:11.027Z] [INFO] Attempting to resume suspended AudioContext...
+[2026-08-23T05:43:11.339Z] [INFO] [Fast Refresh] rebuilding
+[2026-08-23T05:43:11.537Z] [INFO] Current time: 1:43 PM
+[2026-08-23T05:43:11.545Z] [INFO] Prayer: Fajr, Time: 6:01 AM
+[2026-08-23T05:43:11.547Z] [INFO] Prayer: Syuruk, Time: 7:09 PM
+[2026-08-23T05:43:11.549Z] [INFO] Prayer: Zuhr, Time: 1:19 PM
+[2026-08-23T05:43:11.551Z] [INFO] Prayer: Asr, Time: 4:32 PM
+[2026-08-23T05:43:11.552Z] [INFO] Prayer: Maghrib, Time: 7:24 PM
+[2026-08-23T05:43:11.558Z] [INFO] Prayer: Isha, Time: 8:35 PM
+[2026-08-23T05:43:11.561Z] [INFO] Current prayer: Zuhr (Index: 2)
+[2026-08-23T05:43:11.566Z] [INFO] Current time: 1:43 PM
+[2026-08-23T05:43:11.568Z] [INFO] Prayer: Fajr, Time: 6:01 AM
+[2026-08-23T05:43:11.569Z] [INFO] Prayer: Syuruk, Time: 7:09 PM
+[2026-08-23T05:43:11.571Z] [INFO] Prayer: Zuhr, Time: 1:19 PM
+[2026-08-23T05:43:11.577Z] [INFO] Prayer: Asr, Time: 4:32 PM
+[2026-08-23T05:43:11.578Z] [INFO] Prayer: Maghrib, Time: 7:24 PM
+[2026-08-23T05:43:11.583Z] [INFO] Prayer: Isha, Time: 8:35 PM
+[2026-08-23T05:43:11.585Z] [INFO] Current prayer: Zuhr (Index: 2)
+[2026-08-23T05:43:11.587Z] [INFO] Cleaning up prayer time monitoring...
+[2026-08-23T05:43:11.588Z] [INFO] Cleaning up audio resources...
+[2026-08-23T05:43:11.593Z] [INFO] Setting up prayer time monitoring...
+[2026-08-23T05:43:11.603Z] [INFO] [Fast Refresh] rebuilding
+[2026-08-23T05:43:11.918Z] [INFO] [Fast Refresh] rebuilding
+[2026-08-23T05:43:12.446Z] [INFO] [Fast Refresh] rebuilding
+[2026-08-23T05:43:15.578Z] [INFO] Window gained focus
+[2026-08-23T05:43:15.906Z] [INFO] Initializing enhanced audio system...
+[2026-08-23T05:43:15.914Z] [INFO] Setting up prayer time monitoring...
+[2026-08-23T05:43:15.923Z] [INFO] Initializing enhanced audio system...
+[2026-08-23T05:43:15.928Z] [INFO] Setting up prayer time monitoring...
+[2026-08-23T05:43:15.939Z] [INFO] scope is:  http://localhost:3000/
+[2026-08-23T05:43:15.952Z] [INFO] scope is:  http://localhost:3000/
+[2026-08-23T05:43:15.954Z] [ERROR] Failed to load silent audio: Decoding audio data failed.
+[2026-08-23T05:43:19.496Z] [INFO] Initializing enhanced audio system...
+[2026-08-23T05:43:19.506Z] [INFO] Setting up prayer time monitoring...
+[2026-08-23T05:43:19.512Z] [INFO] Initializing enhanced audio system...
+[2026-08-23T05:43:19.517Z] [INFO] Setting up prayer time monitoring...
+[2026-08-23T05:43:19.523Z] [ERROR] Failed to load silent audio: Decoding audio data failed.
+[2026-08-23T05:43:19.533Z] [INFO] scope is:  http://localhost:3000/
+[2026-08-23T05:43:19.535Z] [INFO] scope is:  http://localhost:3000/
+[2026-08-23T05:43:21.124Z] [INFO] Window lost focus
+[2026-08-23T05:43:24.369Z] [INFO] [Fast Refresh] rebuilding
+[2026-08-23T05:43:24.374Z] [INFO] Current time: 1:43 PM
+[2026-08-23T05:43:24.378Z] [INFO] Prayer: Fajr, Time: 6:01 AM
+[2026-08-23T05:43:24.380Z] [INFO] Prayer: Zuhr, Time: 1:19 PM
+[2026-08-23T05:43:24.381Z] [INFO] Prayer: Syuruk, Time: 7:09 AM
+[2026-08-23T05:43:24.390Z] [INFO] Prayer: Maghrib, Time: 7:24 PM
+[2026-08-23T05:43:24.392Z] [INFO] Prayer: Asr, Time: 4:32 PM
+[2026-08-23T05:43:24.397Z] [INFO] Prayer: Isha, Time: 8:35 PM
+[2026-08-23T05:43:24.399Z] [INFO] Current prayer: Zuhr (Index: 2)
+[2026-08-23T05:43:24.403Z] [INFO] Current time: 1:43 PM
+[2026-08-23T05:43:24.405Z] [INFO] Prayer: Fajr, Time: 6:01 AM
+[2026-08-23T05:43:24.410Z] [INFO] Prayer: Syuruk, Time: 7:09 AM
+[2026-08-23T05:43:24.411Z] [INFO] Prayer: Zuhr, Time: 1:19 PM
+[2026-08-23T05:43:24.417Z] [INFO] Prayer: Asr, Time: 4:32 PM
+[2026-08-23T05:43:24.419Z] [INFO] Prayer: Maghrib, Time: 7:24 PM
+[2026-08-23T05:43:24.430Z] [INFO] Prayer: Isha, Time: 8:35 PM
+[2026-08-23T05:43:24.432Z] [INFO] Current prayer: Zuhr (Index: 2)
+[2026-08-23T05:43:24.437Z] [INFO] Cleaning up prayer time monitoring...
+[2026-08-23T05:43:24.439Z] [INFO] Cleaning up audio resources...
+[2026-08-23T05:43:24.441Z] [INFO] Setting up prayer time monitoring...
+[2026-08-23T05:43:24.451Z] [INFO] [Fast Refresh] rebuilding
+[2026-08-23T05:43:27.372Z] [INFO] Window gained focus
+[2026-08-23T05:43:27.718Z] [INFO] Initializing enhanced audio system...
+[2026-08-23T05:43:27.735Z] [INFO] Setting up prayer time monitoring...
+[2026-08-23T05:43:27.742Z] [INFO] Initializing enhanced audio system...
+[2026-08-23T05:43:27.745Z] [INFO] Setting up prayer time monitoring...
+[2026-08-23T05:43:27.759Z] [INFO] scope is:  http://localhost:3000/
+[2026-08-23T05:43:27.761Z] [INFO] scope is:  http://localhost:3000/
+[2026-08-23T05:43:27.763Z] [ERROR] Failed to load silent audio: Decoding audio data failed.
+[2026-08-23T05:43:29.592Z] [INFO] Window lost focus
+[2026-08-23T05:43:41.927Z] [INFO] Window gained focus
+[2026-08-23T05:43:41.930Z] [INFO] Window lost focus
+[2026-08-23T05:43:58.223Z] [INFO] AudioContext state check: suspended
+[2026-08-23T05:43:58.225Z] [INFO] Attempting to resume suspended AudioContext...
+[2026-08-23T05:44:28.234Z] [INFO] AudioContext state check: suspended
+[2026-08-23T05:44:28.237Z] [INFO] Attempting to resume suspended AudioContext...
+[2026-08-23T05:44:28.246Z] [INFO] Current time: 1:44 PM
+[2026-08-23T05:44:28.248Z] [INFO] Prayer: Fajr, Time: 6:01 AM
+[2026-08-23T05:44:28.250Z] [INFO] Prayer: Syuruk, Time: 7:09 AM
+[2026-08-23T05:44:28.251Z] [INFO] Prayer: Zuhr, Time: 1:19 PM
+[2026-08-23T05:44:28.257Z] [INFO] Prayer: Asr, Time: 4:32 PM
+[2026-08-23T05:44:28.261Z] [INFO] Prayer: Maghrib, Time: 7:24 PM
+[2026-08-23T05:44:28.263Z] [INFO] Prayer: Isha, Time: 8:35 PM
+[2026-08-23T05:44:28.268Z] [INFO] Current prayer: Zuhr (Index: 2)
+[2026-08-23T05:44:28.270Z] [INFO] Current time: 1:44 PM
+[2026-08-23T05:44:28.271Z] [INFO] Prayer: Fajr, Time: 6:01 AM
+[2026-08-23T05:44:28.276Z] [INFO] Prayer: Syuruk, Time: 7:09 AM
+[2026-08-23T05:44:28.281Z] [INFO] Prayer: Zuhr, Time: 1:19 PM
+[2026-08-23T05:44:28.282Z] [INFO] Prayer: Asr, Time: 4:32 PM
+[2026-08-23T05:44:28.287Z] [INFO] Prayer: Maghrib, Time: 7:24 PM
+[2026-08-23T05:44:28.289Z] [INFO] Prayer: Isha, Time: 8:35 PM
+[2026-08-23T05:44:28.290Z] [INFO] Current prayer: Zuhr (Index: 2)
+[2026-08-23T05:44:28.295Z] [INFO] Current time: 1:44 PM
+[2026-08-23T05:44:28.299Z] [INFO] Prayer: Fajr, Time: 6:01 AM
+[2026-08-23T05:44:28.301Z] [INFO] Prayer: Syuruk, Time: 7:09 AM
+[2026-08-23T05:44:28.306Z] [INFO] Prayer: Zuhr, Time: 1:19 PM
+[2026-08-23T05:44:28.308Z] [INFO] Prayer: Asr, Time: 4:32 PM
+[2026-08-23T05:44:28.310Z] [INFO] Prayer: Maghrib, Time: 7:24 PM
+[2026-08-23T05:44:28.314Z] [INFO] Prayer: Isha, Time: 8:35 PM
+[2026-08-23T05:44:28.316Z] [INFO] Current prayer: Zuhr (Index: 2)
+[2026-08-23T05:44:58.224Z] [INFO] AudioContext state check: suspended
+[2026-08-23T05:44:58.227Z] [INFO] Attempting to resume suspended AudioContext...
+[2026-08-23T05:45:28.228Z] [INFO] AudioContext state check: suspended
+[2026-08-23T05:45:28.234Z] [INFO] Attempting to resume suspended AudioContext...
+[2026-08-23T05:45:28.236Z] [INFO] Current time: 1:45 PM
+[2026-08-23T05:45:28.243Z] [INFO] Prayer: Fajr, Time: 6:01 AM
+[2026-08-23T05:45:28.245Z] [INFO] Prayer: Syuruk, Time: 7:09 AM
+[2026-08-23T05:45:28.246Z] [INFO] Prayer: Zuhr, Time: 1:19 PM
+[2026-08-23T05:45:28.248Z] [INFO] Prayer: Asr, Time: 4:32 PM
+[2026-08-23T05:45:28.254Z] [INFO] Prayer: Maghrib, Time: 7:24 PM
+[2026-08-23T05:45:28.255Z] [INFO] Prayer: Isha, Time: 8:35 PM
+[2026-08-23T05:45:28.260Z] [INFO] Current prayer: Zuhr (Index: 2)
+[2026-08-23T05:45:28.264Z] [INFO] Current time: 1:45 PM
+[2026-08-23T05:45:28.266Z] [INFO] Prayer: Fajr, Time: 6:01 AM
+[2026-08-23T05:45:28.267Z] [INFO] Prayer: Syuruk, Time: 7:09 AM
+[2026-08-23T05:45:28.273Z] [INFO] Prayer: Zuhr, Time: 1:19 PM
+[2026-08-23T05:45:28.275Z] [INFO] Prayer: Asr, Time: 4:32 PM
+[2026-08-23T05:45:28.279Z] [INFO] Prayer: Maghrib, Time: 7:24 PM
+[2026-08-23T05:45:28.281Z] [INFO] Prayer: Isha, Time: 8:35 PM
+[2026-08-23T05:45:28.286Z] [INFO] Current prayer: Zuhr (Index: 2)
+[2026-08-23T05:45:28.288Z] [INFO] Current time: 1:45 PM
+[2026-08-23T05:45:28.289Z] [INFO] Prayer: Fajr, Time: 6:01 AM
+[2026-08-23T05:45:28.294Z] [INFO] Prayer: Syuruk, Time: 7:09 AM
+[2026-08-23T05:45:28.297Z] [INFO] Prayer: Zuhr, Time: 1:19 PM
+[2026-08-23T05:45:28.299Z] [INFO] Prayer: Asr, Time: 4:32 PM
+[2026-08-23T05:45:28.304Z] [INFO] Prayer: Maghrib, Time: 7:24 PM
+[2026-08-23T05:45:28.306Z] [INFO] Prayer: Isha, Time: 8:35 PM
+[2026-08-23T05:45:28.308Z] [INFO] Current prayer: Zuhr (Index: 2)
+[2026-08-23T05:45:58.218Z] [INFO] AudioContext state check: suspended
+[2026-08-23T05:45:58.220Z] [INFO] Attempting to resume suspended AudioContext...
+[2026-08-23T05:46:28.224Z] [INFO] AudioContext state check: suspended
+[2026-08-23T05:46:28.234Z] [INFO] Attempting to resume suspended AudioContext...
+[2026-08-23T05:46:28.236Z] [INFO] Current time: 1:46 PM
+[2026-08-23T05:46:28.238Z] [INFO] Prayer: Fajr, Time: 6:01 AM
+[2026-08-23T05:46:28.239Z] [INFO] Prayer: Syuruk, Time: 7:09 AM
+[2026-08-23T05:46:28.244Z] [INFO] Prayer: Zuhr, Time: 1:19 PM
+[2026-08-23T05:46:28.248Z] [INFO] Prayer: Asr, Time: 4:32 PM
+[2026-08-23T05:46:28.250Z] [INFO] Prayer: Maghrib, Time: 7:24 PM
+[2026-08-23T05:46:28.255Z] [INFO] Prayer: Isha, Time: 8:35 PM
+[2026-08-23T05:46:28.257Z] [INFO] Current prayer: Zuhr (Index: 2)
+[2026-08-23T05:46:28.259Z] [INFO] Current time: 1:46 PM
+[2026-08-23T05:46:28.263Z] [INFO] Prayer: Fajr, Time: 6:01 AM
+[2026-08-23T05:46:28.268Z] [INFO] Prayer: Syuruk, Time: 7:09 AM
+[2026-08-23T05:46:28.269Z] [INFO] Prayer: Zuhr, Time: 1:19 PM
+[2026-08-23T05:46:28.274Z] [INFO] Prayer: Asr, Time: 4:32 PM
+[2026-08-23T05:46:28.276Z] [INFO] Prayer: Maghrib, Time: 7:24 PM
+[2026-08-23T05:46:28.278Z] [INFO] Prayer: Isha, Time: 8:35 PM
+[2026-08-23T05:46:28.283Z] [INFO] Current prayer: Zuhr (Index: 2)
+[2026-08-23T05:46:28.287Z] [INFO] Current time: 1:46 PM
+[2026-08-23T05:46:28.289Z] [INFO] Prayer: Fajr, Time: 6:01 AM
+[2026-08-23T05:46:28.294Z] [INFO] Prayer: Syuruk, Time: 7:09 AM
+[2026-08-23T05:46:28.296Z] [INFO] Prayer: Zuhr, Time: 1:19 PM
+[2026-08-23T05:46:28.297Z] [INFO] Prayer: Asr, Time: 4:32 PM
+[2026-08-23T05:46:28.301Z] [INFO] Prayer: Maghrib, Time: 7:24 PM
+[2026-08-23T05:46:28.305Z] [INFO] Prayer: Isha, Time: 8:35 PM
+[2026-08-23T05:46:28.307Z] [INFO] Current prayer: Zuhr (Index: 2)
+[2026-08-23T05:47:28.231Z] [INFO] Current time: 1:47 PM
+[2026-08-23T05:47:28.237Z] [INFO] Prayer: Fajr, Time: 6:01 AM
+[2026-08-23T05:47:28.241Z] [INFO] Prayer: Syuruk, Time: 7:09 AM
+[2026-08-23T05:47:28.247Z] [INFO] Prayer: Zuhr, Time: 1:19 PM
+[2026-08-23T05:47:28.249Z] [INFO] Prayer: Asr, Time: 4:32 PM
+[2026-08-23T05:47:28.250Z] [INFO] Prayer: Maghrib, Time: 7:24 PM
+[2026-08-23T05:47:28.252Z] [INFO] Prayer: Isha, Time: 8:35 PM
+[2026-08-23T05:47:28.258Z] [INFO] Current prayer: Zuhr (Index: 2)
+[2026-08-23T05:47:28.263Z] [INFO] Current time: 1:47 PM
+[2026-08-23T05:47:28.265Z] [INFO] Prayer: Fajr, Time: 6:01 AM
+[2026-08-23T05:47:28.270Z] [INFO] Prayer: Syuruk, Time: 7:09 AM
+[2026-08-23T05:47:28.272Z] [INFO] Prayer: Zuhr, Time: 1:19 PM
+[2026-08-23T05:47:28.273Z] [INFO] Prayer: Asr, Time: 4:32 PM
+[2026-08-23T05:47:28.278Z] [INFO] Prayer: Maghrib, Time: 7:24 PM
+[2026-08-23T05:47:28.283Z] [INFO] Prayer: Isha, Time: 8:35 PM
+[2026-08-23T05:47:28.285Z] [INFO] Current prayer: Zuhr (Index: 2)
+[2026-08-23T05:47:28.290Z] [INFO] Current time: 1:47 PM
+[2026-08-23T05:47:28.291Z] [INFO] Prayer: Fajr, Time: 6:01 AM
+[2026-08-23T05:47:28.293Z] [INFO] Prayer: Syuruk, Time: 7:09 AM
+[2026-08-23T05:47:28.298Z] [INFO] Prayer: Zuhr, Time: 1:19 PM
+[2026-08-23T05:47:28.302Z] [INFO] Prayer: Asr, Time: 4:32 PM
+[2026-08-23T05:47:28.304Z] [INFO] Prayer: Maghrib, Time: 7:24 PM
+[2026-08-23T05:47:28.308Z] [INFO] Prayer: Isha, Time: 8:35 PM
+[2026-08-23T05:47:28.310Z] [INFO] Current prayer: Zuhr (Index: 2)
+[2026-08-23T05:47:42.228Z] [INFO] AudioContext state check: suspended
+[2026-08-23T05:47:42.230Z] [INFO] Attempting to resume suspended AudioContext...
+[2026-08-23T05:48:21.595Z] [INFO] [Fast Refresh] rebuilding
+[2026-08-23T05:48:28.220Z] [INFO] Current time: 1:48 PM
+[2026-08-23T05:48:28.228Z] [INFO] Prayer: Fajr, Time: 6:01 AM
+[2026-08-23T05:48:28.233Z] [INFO] Prayer: Syuruk, Time: 7:09 AM
+[2026-08-23T05:48:28.234Z] [INFO] Prayer: Zuhr, Time: 1:19 PM
+[2026-08-23T05:48:28.236Z] [INFO] Prayer: Asr, Time: 4:32 PM
+[2026-08-23T05:48:28.240Z] [INFO] Prayer: Maghrib, Time: 7:24 PM
+[2026-08-23T05:48:28.245Z] [INFO] Prayer: Isha, Time: 8:35 PM
+[2026-08-23T05:48:28.247Z] [INFO] Current prayer: Zuhr (Index: 2)
+[2026-08-23T05:48:28.251Z] [INFO] Current time: 1:48 PM
+[2026-08-23T05:48:28.253Z] [INFO] Prayer: Fajr, Time: 6:01 AM
+[2026-08-23T05:48:28.255Z] [INFO] Prayer: Syuruk, Time: 7:09 AM
+[2026-08-23T05:48:28.259Z] [INFO] Prayer: Zuhr, Time: 1:19 PM
+[2026-08-23T05:48:28.263Z] [INFO] Prayer: Asr, Time: 4:32 PM
+[2026-08-23T05:48:28.265Z] [INFO] Prayer: Maghrib, Time: 7:24 PM
+[2026-08-23T05:48:28.269Z] [INFO] Prayer: Isha, Time: 8:35 PM
+[2026-08-23T05:48:28.271Z] [INFO] Current prayer: Zuhr (Index: 2)
+[2026-08-23T05:48:28.273Z] [INFO] Current time: 1:48 PM
+[2026-08-23T05:48:28.277Z] [INFO] Prayer: Fajr, Time: 6:01 AM
+[2026-08-23T05:48:28.283Z] [INFO] Prayer: Syuruk, Time: 7:09 AM
+[2026-08-23T05:48:28.285Z] [INFO] Prayer: Zuhr, Time: 1:19 PM
+[2026-08-23T05:48:28.289Z] [INFO] Prayer: Asr, Time: 4:32 PM
+[2026-08-23T05:48:28.291Z] [INFO] Prayer: Maghrib, Time: 7:24 PM
+[2026-08-23T05:48:28.293Z] [INFO] Prayer: Isha, Time: 8:35 PM
+[2026-08-23T05:48:28.297Z] [INFO] Current prayer: Zuhr (Index: 2)
+[2026-08-23T05:48:42.220Z] [INFO] AudioContext state check: suspended
+[2026-08-23T05:48:42.223Z] [INFO] Attempting to resume suspended AudioContext...
+[2026-08-23T05:48:48.014Z] [INFO] [Fast Refresh] rebuilding
+[2026-08-23T05:48:48.027Z] [INFO] Current time: 1:48 PM
+[2026-08-23T05:48:48.030Z] [INFO] Prayer: Fajr, Time: 6:01 AM
+[2026-08-23T05:48:48.032Z] [INFO] Prayer: Syuruk, Time: 7:09 AM
+[2026-08-23T05:48:48.033Z] [INFO] Prayer: Zuhr, Time: 1:19 PM
+[2026-08-23T05:48:48.035Z] [INFO] Prayer: Asr, Time: 4:32 PM
+[2026-08-23T05:48:48.041Z] [INFO] Prayer: Maghrib, Time: 7:24 PM
+[2026-08-23T05:48:48.046Z] [INFO] Prayer: Isha, Time: 8:35 PM
+[2026-08-23T05:48:48.048Z] [INFO] Current prayer: Zuhr (Index: 2)
+[2026-08-23T05:48:48.050Z] [INFO] Current time: 1:48 PM
+[2026-08-23T05:48:48.051Z] [INFO] Prayer: Fajr, Time: 6:01 AM
+[2026-08-23T05:48:48.056Z] [INFO] Prayer: Syuruk, Time: 7:09 AM
+[2026-08-23T05:48:48.060Z] [INFO] Prayer: Zuhr, Time: 1:19 PM
+[2026-08-23T05:48:48.064Z] [INFO] Prayer: Asr, Time: 4:32 PM
+[2026-08-23T05:48:48.066Z] [INFO] Prayer: Maghrib, Time: 7:24 PM
+[2026-08-23T05:48:48.067Z] [INFO] Prayer: Isha, Time: 8:35 PM
+[2026-08-23T05:48:48.071Z] [INFO] Current prayer: Zuhr (Index: 2)
+[2026-08-23T05:48:48.073Z] [INFO] Cleaning up prayer time monitoring...
+[2026-08-23T05:48:48.077Z] [INFO] Cleaning up audio resources...
+[2026-08-23T05:48:48.083Z] [INFO] Setting up prayer time monitoring...
+[2026-08-23T05:48:48.095Z] [INFO] [Fast Refresh] rebuilding
+[2026-08-23T05:49:04.574Z] [INFO] [Fast Refresh] rebuilding
+[2026-08-23T05:49:04.578Z] [INFO] Prayer: Fajr, Time: 6:01 AM
+[2026-08-23T05:49:04.583Z] [INFO] Prayer: Syuruk, Time: 7:09 AM
+[2026-08-23T05:49:04.585Z] [INFO] Prayer: Zuhr, Time: 1:19 PM
+[2026-08-23T05:49:04.587Z] [INFO] Prayer: Asr, Time: 4:32 PM
+[2026-08-23T05:49:04.589Z] [INFO] Prayer: Maghrib, Time: 7:24 PM
+[2026-08-23T05:49:04.593Z] [INFO] Prayer: Isha, Time: 8:35 PM
+[2026-08-23T05:49:04.598Z] [INFO] Current prayer: Zuhr (Index: 2)
+[2026-08-23T05:49:04.602Z] [INFO] Prayer: Fajr, Time: 6:01 AM
+[2026-08-23T05:49:04.605Z] [INFO] Prayer: Syuruk, Time: 7:09 AM
+[2026-08-23T05:49:04.607Z] [INFO] Prayer: Zuhr, Time: 1:19 PM
+[2026-08-23T05:49:04.609Z] [INFO] Prayer: Asr, Time: 4:32 PM
+[2026-08-23T05:49:04.614Z] [INFO] Prayer: Maghrib, Time: 7:24 PM
+[2026-08-23T05:49:04.618Z] [INFO] Prayer: Isha, Time: 8:35 PM
+[2026-08-23T05:49:04.620Z] [INFO] Current prayer: Zuhr (Index: 2)
+[2026-08-23T05:49:04.625Z] [INFO] Cleaning up prayer time monitoring...
+[2026-08-23T05:49:04.626Z] [INFO] Cleaning up audio resources...
+[2026-08-23T05:49:04.628Z] [INFO] Setting up prayer time monitoring...
+[2026-08-23T05:49:04.639Z] [INFO] [Fast Refresh] rebuilding
+[2026-08-23T05:49:26.437Z] [INFO] [Fast Refresh] rebuilding
+[2026-08-23T05:49:26.442Z] [INFO] Prayer: Fajr, Time: 6:01 AM
+[2026-08-23T05:49:26.447Z] [INFO] Prayer: Fajr, Time: 6:01 AM
+[2026-08-23T05:49:26.448Z] [ERROR] Warning: Cannot update a component (`%s`) while rendering a different component (`%s`). To locate the bad setState() call inside `%s`, follow the stack trace as described in https://reactjs.org/link/setstate-in-render%s HotReload PrayerTimes PrayerTimes 
+    at PrayerTimes (webpack-internal:///(app-pages-browser)/./components/PrayerTimes/PrayerTimes.tsx:37:11)
+    at div
+    at div
+    at main
+    at InnerLayoutRouter (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/layout-router.js:241:11)
+    at RedirectErrorBoundary (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/redirect-boundary.js:72:9)
+    at RedirectBoundary (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/redirect-boundary.js:80:11)
+    at NotFoundErrorBoundary (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/not-found-boundary.js:54:9)
+    at NotFoundBoundary (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/not-found-boundary.js:62:11)
+    at LoadingBoundary (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/layout-router.js:338:11)
+    at ErrorBoundary (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/error-boundary.js:110:11)
+    at InnerScrollAndFocusHandler (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/layout-router.js:152:9)
+    at ScrollAndFocusHandler (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/layout-router.js:227:11)
+    at RenderFromTemplateContext (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/render-from-template-context.js:15:44)
+    at OuterLayoutRouter (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/layout-router.js:348:11)
+    at body
+    at html
+    at RedirectErrorBoundary (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/redirect-boundary.js:72:9)
+    at RedirectBoundary (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/redirect-boundary.js:80:11)
+    at NotFoundErrorBoundary (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/not-found-boundary.js:54:9)
+    at NotFoundBoundary (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/not-found-boundary.js:62:11)
+    at DevRootNotFoundBoundary (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/dev-root-not-found-boundary.js:32:11)
+    at ReactDevOverlay (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/react-dev-overlay/internal/ReactDevOverlay.js:66:9)
+    at HotReload (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/react-dev-overlay/hot-reloader-client.js:294:11)
+    at Router (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/app-router.js:157:11)
+    at ErrorBoundaryHandler (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/error-boundary.js:82:9)
+    at ErrorBoundary (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/error-boundary.js:110:11)
+    at AppRouter (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/app-router.js:440:13)
+    at ServerRoot (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:126:11)
+    at RSCComponent
+    at Root (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:142:11)
+[2026-08-23T05:49:26.450Z] [FATAL] Uncaught Error: ReferenceError: currentPrayer is not defined
+    at eval (webpack-internal:///(app-pages-browser)/./services/PrayerTimeService.tsx:58:31)
+    at Array.forEach (<anonymous>)
+    at getCurrentPrayer (webpack-internal:///(app-pages-browser)/./services/PrayerTimeService.tsx:47:23)
+    at PrayerTimes (webpack-internal:///(app-pages-browser)/./components/PrayerTimes/PrayerTimes.tsx:75:180)
+    at renderWithHooks (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:10732:18)
+    at updateFunctionComponent (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:15215:20)
+    at beginWork$1 (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:17368:16)
+    at beginWork (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:25711:14)
+    at performUnitOfWork (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:24557:12)
+    at workLoopSync (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:24273:5)
+    at renderRootSync (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:24228:7)
+    at performSyncWorkOnRoot (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:23705:20)
+    at flushSyncWorkAcrossRoots_impl (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:10000:13)
+    at flushSyncWorkOnAllRoots (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:9960:3)
+    at flushSync$1 (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:23817:7)
+    at Object.scheduleRefresh (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:26069:5)
+    at eval (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-refresh/cjs/react-refresh-runtime.development.js:265:17)
+    at Set.forEach (<anonymous>)
+    at Object.performReactRefresh (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-refresh/cjs/react-refresh-runtime.development.js:254:26)
+    at applyUpdate (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/@next/react-refresh-utils/dist/internal/helpers.js:121:31)
+    at statusHandler (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/@next/react-refresh-utils/dist/internal/helpers.js:138:13)
+    at setStatus (http://localhost:3000/_next/static/chunks/webpack.js?v=1787463807472:508:55)
+    at http://localhost:3000/_next/static/chunks/webpack.js?v=1787463807472:679:21
+[2026-08-23T05:49:26.452Z] [FATAL] Uncaught Error: ReferenceError: currentPrayer is not defined
+    at eval (webpack-internal:///(app-pages-browser)/./services/PrayerTimeService.tsx:58:31)
+    at Array.forEach (<anonymous>)
+    at getCurrentPrayer (webpack-internal:///(app-pages-browser)/./services/PrayerTimeService.tsx:47:23)
+    at PrayerTimes (webpack-internal:///(app-pages-browser)/./components/PrayerTimes/PrayerTimes.tsx:75:180)
+    at renderWithHooks (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:10732:18)
+    at updateFunctionComponent (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:15215:20)
+    at beginWork$1 (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:17368:16)
+    at HTMLUnknownElement.callCallback (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:19467:14)
+    at Object.invokeGuardedCallbackImpl (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:19516:16)
+    at invokeGuardedCallback (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:19591:29)
+    at beginWork (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:25733:7)
+    at performUnitOfWork (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:24557:12)
+    at workLoopSync (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:24273:5)
+    at renderRootSync (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:24228:7)
+    at performSyncWorkOnRoot (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:23705:20)
+    at flushSyncWorkAcrossRoots_impl (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:10000:13)
+    at flushSyncWorkOnAllRoots (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:9960:3)
+    at flushSync$1 (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:23817:7)
+    at Object.scheduleRefresh (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:26069:5)
+    at eval (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-refresh/cjs/react-refresh-runtime.development.js:265:17)
+    at Set.forEach (<anonymous>)
+    at Object.performReactRefresh (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-refresh/cjs/react-refresh-runtime.development.js:254:26)
+    at applyUpdate (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/@next/react-refresh-utils/dist/internal/helpers.js:121:31)
+    at statusHandler (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/@next/react-refresh-utils/dist/internal/helpers.js:138:13)
+    at setStatus (http://localhost:3000/_next/static/chunks/webpack.js?v=1787463807472:508:55)
+    at http://localhost:3000/_next/static/chunks/webpack.js?v=1787463807472:679:21
+[2026-08-23T05:49:26.457Z] [FATAL] Uncaught Error: ReferenceError: currentPrayer is not defined
+    at eval (webpack-internal:///(app-pages-browser)/./services/PrayerTimeService.tsx:58:31)
+    at Array.forEach (<anonymous>)
+    at getCurrentPrayer (webpack-internal:///(app-pages-browser)/./services/PrayerTimeService.tsx:47:23)
+    at PrayerTimes (webpack-internal:///(app-pages-browser)/./components/PrayerTimes/PrayerTimes.tsx:75:180)
+    at renderWithHooks (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:10732:18)
+    at updateFunctionComponent (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:15215:20)
+    at beginWork$1 (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:17368:16)
+    at beginWork (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:25711:14)
+    at performUnitOfWork (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:24557:12)
+    at workLoopSync (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:24273:5)
+    at renderRootSync (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:24228:7)
+    at performSyncWorkOnRoot (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:23705:20)
+    at flushSyncWorkAcrossRoots_impl (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:10000:13)
+    at flushSyncWorkOnAllRoots (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:9960:3)
+    at flushSync$1 (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:23817:7)
+    at Object.scheduleRefresh (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:26069:5)
+    at eval (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-refresh/cjs/react-refresh-runtime.development.js:265:17)
+    at Set.forEach (<anonymous>)
+    at Object.performReactRefresh (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-refresh/cjs/react-refresh-runtime.development.js:254:26)
+    at applyUpdate (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/@next/react-refresh-utils/dist/internal/helpers.js:121:31)
+    at statusHandler (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/@next/react-refresh-utils/dist/internal/helpers.js:138:13)
+    at setStatus (http://localhost:3000/_next/static/chunks/webpack.js?v=1787463807472:508:55)
+    at http://localhost:3000/_next/static/chunks/webpack.js?v=1787463807472:679:21
+[2026-08-23T05:49:26.460Z] [FATAL] Uncaught Error: ReferenceError: currentPrayer is not defined
+    at eval (webpack-internal:///(app-pages-browser)/./services/PrayerTimeService.tsx:58:31)
+    at Array.forEach (<anonymous>)
+    at getCurrentPrayer (webpack-internal:///(app-pages-browser)/./services/PrayerTimeService.tsx:47:23)
+    at PrayerTimes (webpack-internal:///(app-pages-browser)/./components/PrayerTimes/PrayerTimes.tsx:75:180)
+    at renderWithHooks (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:10732:18)
+    at updateFunctionComponent (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:15215:20)
+    at beginWork$1 (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:17368:16)
+    at beginWork (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:25711:14)
+    at performUnitOfWork (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:24557:12)
+    at workLoopSync (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:24273:5)
+    at renderRootSync (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:24228:7)
+    at performSyncWorkOnRoot (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:23705:20)
+    at flushSyncWorkAcrossRoots_impl (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:10000:13)
+    at flushSyncWorkOnAllRoots (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:9960:3)
+    at flushSync$1 (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:23817:7)
+    at Object.scheduleRefresh (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:26069:5)
+    at eval (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-refresh/cjs/react-refresh-runtime.development.js:265:17)
+    at Set.forEach (<anonymous>)
+    at Object.performReactRefresh (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-refresh/cjs/react-refresh-runtime.development.js:254:26)
+    at applyUpdate (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/@next/react-refresh-utils/dist/internal/helpers.js:121:31)
+    at statusHandler (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/@next/react-refresh-utils/dist/internal/helpers.js:138:13)
+    at setStatus (http://localhost:3000/_next/static/chunks/webpack.js?v=1787463807472:508:55)
+    at http://localhost:3000/_next/static/chunks/webpack.js?v=1787463807472:679:21
+[2026-08-23T05:49:26.466Z] [FATAL] Uncaught Error: ReferenceError: currentPrayer is not defined
+    at eval (webpack-internal:///(app-pages-browser)/./services/PrayerTimeService.tsx:58:31)
+    at Array.forEach (<anonymous>)
+    at getCurrentPrayer (webpack-internal:///(app-pages-browser)/./services/PrayerTimeService.tsx:47:23)
+    at PrayerTimes (webpack-internal:///(app-pages-browser)/./components/PrayerTimes/PrayerTimes.tsx:75:180)
+    at renderWithHooks (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:10732:18)
+    at updateFunctionComponent (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:15215:20)
+    at beginWork$1 (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:17368:16)
+    at beginWork (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:25711:14)
+    at performUnitOfWork (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:24557:12)
+    at workLoopSync (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:24273:5)
+    at renderRootSync (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:24228:7)
+    at performSyncWorkOnRoot (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:23705:20)
+    at flushSyncWorkAcrossRoots_impl (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:10000:13)
+    at flushSyncWorkOnAllRoots (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:9960:3)
+    at flushSync$1 (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:23817:7)
+    at Object.scheduleRefresh (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:26069:5)
+    at eval (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-refresh/cjs/react-refresh-runtime.development.js:265:17)
+    at Set.forEach (<anonymous>)
+    at Object.performReactRefresh (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-refresh/cjs/react-refresh-runtime.development.js:254:26)
+    at applyUpdate (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/@next/react-refresh-utils/dist/internal/helpers.js:121:31)
+    at statusHandler (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/@next/react-refresh-utils/dist/internal/helpers.js:138:13)
+    at setStatus (http://localhost:3000/_next/static/chunks/webpack.js?v=1787463807472:508:55)
+    at http://localhost:3000/_next/static/chunks/webpack.js?v=1787463807472:679:21
+[2026-08-23T05:49:26.468Z] [INFO] Prayer: Fajr, Time: 6:01 AM
+[2026-08-23T05:49:26.470Z] [INFO] Prayer: Fajr, Time: 6:01 AM
+[2026-08-23T05:49:26.471Z] [FATAL] Uncaught Error: ReferenceError: currentPrayer is not defined
+    at eval (webpack-internal:///(app-pages-browser)/./services/PrayerTimeService.tsx:58:31)
+    at Array.forEach (<anonymous>)
+    at getCurrentPrayer (webpack-internal:///(app-pages-browser)/./services/PrayerTimeService.tsx:47:23)
+    at PrayerTimes (webpack-internal:///(app-pages-browser)/./components/PrayerTimes/PrayerTimes.tsx:75:180)
+    at renderWithHooks (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:10732:18)
+    at updateFunctionComponent (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:15215:20)
+    at beginWork$1 (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:17368:16)
+    at HTMLUnknownElement.callCallback (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:19467:14)
+    at Object.invokeGuardedCallbackImpl (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:19516:16)
+    at invokeGuardedCallback (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:19591:29)
+    at beginWork (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:25733:7)
+    at performUnitOfWork (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:24557:12)
+    at workLoopSync (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:24273:5)
+    at renderRootSync (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:24228:7)
+    at recoverFromConcurrentError (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:23453:20)
+    at performSyncWorkOnRoot (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:23717:20)
+    at flushSyncWorkAcrossRoots_impl (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:10000:13)
+    at flushSyncWorkOnAllRoots (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:9960:3)
+    at flushSync$1 (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:23817:7)
+    at Object.scheduleRefresh (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:26069:5)
+    at eval (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-refresh/cjs/react-refresh-runtime.development.js:265:17)
+    at Set.forEach (<anonymous>)
+    at Object.performReactRefresh (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-refresh/cjs/react-refresh-runtime.development.js:254:26)
+    at applyUpdate (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/@next/react-refresh-utils/dist/internal/helpers.js:121:31)
+    at statusHandler (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/@next/react-refresh-utils/dist/internal/helpers.js:138:13)
+    at setStatus (http://localhost:3000/_next/static/chunks/webpack.js?v=1787463807472:508:55)
+    at http://localhost:3000/_next/static/chunks/webpack.js?v=1787463807472:679:21
+[2026-08-23T05:49:26.477Z] [FATAL] Uncaught Error: ReferenceError: currentPrayer is not defined
+    at eval (webpack-internal:///(app-pages-browser)/./services/PrayerTimeService.tsx:58:31)
+    at Array.forEach (<anonymous>)
+    at getCurrentPrayer (webpack-internal:///(app-pages-browser)/./services/PrayerTimeService.tsx:47:23)
+    at PrayerTimes (webpack-internal:///(app-pages-browser)/./components/PrayerTimes/PrayerTimes.tsx:75:180)
+    at renderWithHooks (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:10732:18)
+    at updateFunctionComponent (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:15215:20)
+    at beginWork$1 (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:17368:16)
+    at beginWork (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:25711:14)
+    at performUnitOfWork (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:24557:12)
+    at workLoopSync (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:24273:5)
+    at renderRootSync (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:24228:7)
+    at recoverFromConcurrentError (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:23453:20)
+    at performSyncWorkOnRoot (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:23717:20)
+    at flushSyncWorkAcrossRoots_impl (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:10000:13)
+    at flushSyncWorkOnAllRoots (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:9960:3)
+    at flushSync$1 (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:23817:7)
+    at Object.scheduleRefresh (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:26069:5)
+    at eval (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-refresh/cjs/react-refresh-runtime.development.js:265:17)
+    at Set.forEach (<anonymous>)
+    at Object.performReactRefresh (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-refresh/cjs/react-refresh-runtime.development.js:254:26)
+    at applyUpdate (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/@next/react-refresh-utils/dist/internal/helpers.js:121:31)
+    at statusHandler (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/@next/react-refresh-utils/dist/internal/helpers.js:138:13)
+    at setStatus (http://localhost:3000/_next/static/chunks/webpack.js?v=1787463807472:508:55)
+    at http://localhost:3000/_next/static/chunks/webpack.js?v=1787463807472:679:21
+[2026-08-23T05:49:26.505Z] [FATAL] Uncaught Error: ReferenceError: currentPrayer is not defined
+    at eval (webpack-internal:///(app-pages-browser)/./services/PrayerTimeService.tsx:58:31)
+    at Array.forEach (<anonymous>)
+    at getCurrentPrayer (webpack-internal:///(app-pages-browser)/./services/PrayerTimeService.tsx:47:23)
+    at PrayerTimes (webpack-internal:///(app-pages-browser)/./components/PrayerTimes/PrayerTimes.tsx:75:180)
+    at renderWithHooks (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:10732:18)
+    at updateFunctionComponent (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:15215:20)
+    at beginWork$1 (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:17368:16)
+    at beginWork (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:25711:14)
+    at performUnitOfWork (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:24557:12)
+    at workLoopSync (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:24273:5)
+    at renderRootSync (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:24228:7)
+    at recoverFromConcurrentError (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:23453:20)
+    at performSyncWorkOnRoot (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:23717:20)
+    at flushSyncWorkAcrossRoots_impl (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:10000:13)
+    at flushSyncWorkOnAllRoots (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:9960:3)
+    at flushSync$1 (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:23817:7)
+    at Object.scheduleRefresh (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:26069:5)
+    at eval (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-refresh/cjs/react-refresh-runtime.development.js:265:17)
+    at Set.forEach (<anonymous>)
+    at Object.performReactRefresh (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-refresh/cjs/react-refresh-runtime.development.js:254:26)
+    at applyUpdate (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/@next/react-refresh-utils/dist/internal/helpers.js:121:31)
+    at statusHandler (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/@next/react-refresh-utils/dist/internal/helpers.js:138:13)
+    at setStatus (http://localhost:3000/_next/static/chunks/webpack.js?v=1787463807472:508:55)
+    at http://localhost:3000/_next/static/chunks/webpack.js?v=1787463807472:679:21
+[2026-08-23T05:49:26.509Z] [FATAL] Uncaught Error: ReferenceError: currentPrayer is not defined
+    at eval (webpack-internal:///(app-pages-browser)/./services/PrayerTimeService.tsx:58:31)
+    at Array.forEach (<anonymous>)
+    at getCurrentPrayer (webpack-internal:///(app-pages-browser)/./services/PrayerTimeService.tsx:47:23)
+    at PrayerTimes (webpack-internal:///(app-pages-browser)/./components/PrayerTimes/PrayerTimes.tsx:75:180)
+    at renderWithHooks (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:10732:18)
+    at updateFunctionComponent (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:15215:20)
+    at beginWork$1 (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:17368:16)
+    at beginWork (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:25711:14)
+    at performUnitOfWork (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:24557:12)
+    at workLoopSync (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:24273:5)
+    at renderRootSync (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:24228:7)
+    at recoverFromConcurrentError (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:23453:20)
+    at performSyncWorkOnRoot (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:23717:20)
+    at flushSyncWorkAcrossRoots_impl (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:10000:13)
+    at flushSyncWorkOnAllRoots (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:9960:3)
+    at flushSync$1 (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:23817:7)
+    at Object.scheduleRefresh (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:26069:5)
+    at eval (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-refresh/cjs/react-refresh-runtime.development.js:265:17)
+    at Set.forEach (<anonymous>)
+    at Object.performReactRefresh (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-refresh/cjs/react-refresh-runtime.development.js:254:26)
+    at applyUpdate (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/@next/react-refresh-utils/dist/internal/helpers.js:121:31)
+    at statusHandler (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/@next/react-refresh-utils/dist/internal/helpers.js:138:13)
+    at setStatus (http://localhost:3000/_next/static/chunks/webpack.js?v=1787463807472:508:55)
+    at http://localhost:3000/_next/static/chunks/webpack.js?v=1787463807472:679:21
+[2026-08-23T05:49:26.511Z] [FATAL] Uncaught Error: ReferenceError: currentPrayer is not defined
+    at eval (webpack-internal:///(app-pages-browser)/./services/PrayerTimeService.tsx:58:31)
+    at Array.forEach (<anonymous>)
+    at getCurrentPrayer (webpack-internal:///(app-pages-browser)/./services/PrayerTimeService.tsx:47:23)
+    at PrayerTimes (webpack-internal:///(app-pages-browser)/./components/PrayerTimes/PrayerTimes.tsx:75:180)
+    at renderWithHooks (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:10732:18)
+    at updateFunctionComponent (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:15215:20)
+    at beginWork$1 (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:17368:16)
+    at beginWork (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:25711:14)
+    at performUnitOfWork (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:24557:12)
+    at workLoopSync (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:24273:5)
+    at renderRootSync (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:24228:7)
+    at recoverFromConcurrentError (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:23453:20)
+    at performSyncWorkOnRoot (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:23717:20)
+    at flushSyncWorkAcrossRoots_impl (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:10000:13)
+    at flushSyncWorkOnAllRoots (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:9960:3)
+    at flushSync$1 (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:23817:7)
+    at Object.scheduleRefresh (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:26069:5)
+    at eval (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-refresh/cjs/react-refresh-runtime.development.js:265:17)
+    at Set.forEach (<anonymous>)
+    at Object.performReactRefresh (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-refresh/cjs/react-refresh-runtime.development.js:254:26)
+    at applyUpdate (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/@next/react-refresh-utils/dist/internal/helpers.js:121:31)
+    at statusHandler (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/@next/react-refresh-utils/dist/internal/helpers.js:138:13)
+    at setStatus (http://localhost:3000/_next/static/chunks/webpack.js?v=1787463807472:508:55)
+    at http://localhost:3000/_next/static/chunks/webpack.js?v=1787463807472:679:21
+[2026-08-23T05:49:26.530Z] [ERROR] The above error occurred in the <NotFoundErrorBoundary> component:
+
+    at NotFoundErrorBoundary (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/not-found-boundary.js:54:9)
+    at NotFoundBoundary (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/not-found-boundary.js:62:11)
+    at DevRootNotFoundBoundary (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/dev-root-not-found-boundary.js:32:11)
+    at ReactDevOverlay (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/react-dev-overlay/internal/ReactDevOverlay.js:66:9)
+    at HotReload (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/react-dev-overlay/hot-reloader-client.js:294:11)
+    at Router (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/app-router.js:157:11)
+    at ErrorBoundaryHandler (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/error-boundary.js:82:9)
+    at ErrorBoundary (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/error-boundary.js:110:11)
+    at AppRouter (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/app-router.js:440:13)
+    at ServerRoot (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:126:11)
+    at RSCComponent
+    at Root (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:142:11)
+
+React will try to recreate this component tree from scratch using the error boundary you provided, ReactDevOverlay.
+[2026-08-23T05:50:56.346Z] [INFO] Initializing enhanced audio system...
+[2026-08-23T05:50:56.348Z] [INFO] Setting up prayer time monitoring...
+[2026-08-23T05:50:56.350Z] [INFO] Initializing enhanced audio system...
+[2026-08-23T05:50:56.352Z] [INFO] Setting up prayer time monitoring...
+[2026-08-23T05:50:56.354Z] [INFO] scope is:  http://localhost:3000/
+[2026-08-23T05:50:56.408Z] [INFO] scope is:  http://localhost:3000/
+[2026-08-23T05:50:56.412Z] [ERROR] Failed to load silent audio: Decoding audio data failed.
+[2026-08-23T05:50:56.444Z] [INFO] [Fast Refresh] rebuilding
+[2026-08-23T05:51:00.045Z] [INFO] [Fast Refresh] rebuilding
+[2026-08-23T05:51:04.920Z] [INFO] Window gained focus
+[2026-08-23T05:51:07.006Z] [INFO] Initializing enhanced audio system...
+[2026-08-23T05:51:07.015Z] [INFO] Setting up prayer time monitoring...
+[2026-08-23T05:51:07.023Z] [INFO] Initializing enhanced audio system...
+[2026-08-23T05:51:07.028Z] [INFO] Setting up prayer time monitoring...
+[2026-08-23T05:51:07.034Z] [ERROR] Failed to load silent audio: Decoding audio data failed.
+[2026-08-23T05:51:07.044Z] [INFO] scope is:  http://localhost:3000/
+[2026-08-23T05:51:07.046Z] [INFO] scope is:  http://localhost:3000/
+[2026-08-23T05:51:08.225Z] [INFO] Initializing enhanced audio system...
+[2026-08-23T05:51:08.239Z] [INFO] Setting up prayer time monitoring...
+[2026-08-23T05:51:08.244Z] [INFO] Initializing enhanced audio system...
+[2026-08-23T05:51:08.246Z] [INFO] Setting up prayer time monitoring...
+[2026-08-23T05:51:08.253Z] [ERROR] Failed to load silent audio: Decoding audio data failed.
+[2026-08-23T05:51:08.262Z] [INFO] scope is:  http://localhost:3000/
+[2026-08-23T05:51:08.264Z] [INFO] scope is:  http://localhost:3000/
+[2026-08-23T05:51:22.433Z] [INFO] Initializing enhanced audio system...
+[2026-08-23T05:51:22.440Z] [INFO] Setting up prayer time monitoring...
+[2026-08-23T05:51:22.447Z] [INFO] Initializing enhanced audio system...
+[2026-08-23T05:51:22.451Z] [INFO] Setting up prayer time monitoring...
+[2026-08-23T05:51:22.466Z] [ERROR] Failed to load silent audio: Decoding audio data failed.
+[2026-08-23T05:51:22.468Z] [INFO] scope is:  http://localhost:3000/
+[2026-08-23T05:51:22.469Z] [INFO] scope is:  http://localhost:3000/
+[2026-08-23T05:51:31.589Z] [INFO] Initializing enhanced audio system...
+[2026-08-23T05:51:31.596Z] [INFO] Setting up prayer time monitoring...
+[2026-08-23T05:51:31.610Z] [INFO] Initializing enhanced audio system...
+[2026-08-23T05:51:31.613Z] [INFO] Setting up prayer time monitoring...
+[2026-08-23T05:51:31.624Z] [ERROR] Failed to load silent audio: Decoding audio data failed.
+[2026-08-23T05:51:31.638Z] [INFO] scope is:  http://localhost:3000/
+[2026-08-23T05:51:31.640Z] [INFO] scope is:  http://localhost:3000/
+[2026-08-23T05:51:50.364Z] [INFO] Window lost focus
+[2026-08-23T05:52:01.605Z] [INFO] AudioContext state check: suspended
+[2026-08-23T05:52:01.607Z] [INFO] Attempting to resume suspended AudioContext...
