@@ -96,11 +96,11 @@ export default function PrayerTimes({
             const dhuhaKey = createTimingKey("Dhuha", "main", dhuhaTime)
             if (currentTime.isSame(dhuhaTime, "second") && !lastTriggeredRef.current.has(dhuhaKey)) {
               lastTriggeredRef.current.add(dhuhaKey)
-              playAudioWithPriority("/audio/dhuha.mp3", "prayer")
+              // Pass 0.85 to reduce volume by 15%
+              playAudioWithPriority("/audio/dhuha.mp3", "prayer", 0.85).catch(console.error) 
             }
-            return
+            return 
           }
-
           // 20 minutes before prayer
           const prePrayerTime = prayerTime.clone().subtract(20, "minutes")
           const prePrayerKey = createTimingKey(

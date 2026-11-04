@@ -36,19 +36,26 @@ export default function Clock({ darkMode = false }: Readonly<{ darkMode?: boolea
       // Hourly chime logic
       const isOnTheHour = minute === 0 && second === 0
       if (isOnTheHour && hour >= 5 && hour <= 23 && lastHourRef.current !== hour) {
+        console.log(`Hourly chime triggered at ${hour}:00`)
         lastHourRef.current = hour
-
+        
         let audioPath = ""
+        let volume = 0.5 // Base volume for random chimes
+
         if (hour === 9) {
           audioPath = "/audio/9am.mp3"
+          volume = 0.55 // Increased by 10%
         } else if (hour === 11) {
           audioPath = "/audio/11am.mp3"
+          volume = 0.55 // Increased by 10%
         } else {
           const randomAudio = Math.floor(Math.random() * 8) + 1
           audioPath = `/audio/${randomAudio}.mp3`
         }
 
-        playAudioWithPriority(audioPath, "hourly", 0.5).catch((err) => console.error(err))
+        playAudioWithPriority(audioPath, "hourly", volume).catch((error) => {
+          console.error("Failed to play hourly chime:", error)
+        })
       }
 
       // Reset hour tracking at start of new hour

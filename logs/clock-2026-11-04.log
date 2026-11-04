@@ -1,0 +1,48 @@
+[2026-11-04T02:39:00.776Z] [INFO] Setting up prayer time monitoring...
+[2026-11-04T02:39:00.778Z] [INFO] Initializing enhanced audio system...
+[2026-11-04T02:39:00.779Z] [INFO] Setting up prayer time monitoring...
+[2026-11-04T02:39:00.780Z] [INFO] scope is:  http://localhost:3000/
+[2026-11-04T02:39:00.781Z] [INFO] Initializing enhanced audio system...
+[2026-11-04T02:39:00.817Z] [INFO] scope is:  http://localhost:3000/
+[2026-11-04T02:39:00.818Z] [INFO] [Fast Refresh] rebuilding
+[2026-11-04T02:39:00.819Z] [ERROR] Failed to load silent audio: Decoding audio data failed.
+[2026-11-04T02:39:30.483Z] [INFO] Silent loop started successfully
+[2026-11-04T02:39:30.495Z] [INFO] Silent loop started successfully
+[2026-11-04T02:39:30.497Z] [INFO] Silent loop started successfully
+[2026-11-04T02:39:30.498Z] [INFO] Silent loop started successfully
+[2026-11-04T02:39:30.499Z] [INFO] Silent loop started successfully
+[2026-11-04T02:39:30.501Z] [INFO] Silent loop started successfully
+[2026-11-04T02:39:30.502Z] [INFO] Silent loop started successfully
+[2026-11-04T02:39:30.511Z] [INFO] Silent loop started successfully
+[2026-11-04T02:39:30.512Z] [INFO] Silent loop started successfully
+[2026-11-04T02:39:30.513Z] [INFO] Silent loop started successfully
+[2026-11-04T02:39:30.514Z] [INFO] Silent loop started successfully
+[2026-11-04T02:39:30.516Z] [INFO] Silent loop started successfully
+[2026-11-04T02:39:30.517Z] [INFO] Silent loop started successfully
+[2026-11-04T02:39:30.523Z] [INFO] Silent loop started successfully
+[2026-11-04T02:39:30.525Z] [INFO] Silent loop started successfully
+[2026-11-04T02:39:37.004Z] [INFO] Initializing enhanced audio system...
+[2026-11-04T02:39:37.006Z] [INFO] Setting up prayer time monitoring...
+[2026-11-04T02:39:37.007Z] [INFO] Initializing enhanced audio system...
+[2026-11-04T02:39:37.013Z] [INFO] Setting up prayer time monitoring...
+[2026-11-04T02:39:37.014Z] [ERROR] Failed to load silent audio: Decoding audio data failed.
+[2026-11-04T02:40:01.151Z] [INFO] Silent loop started successfully
+[2026-11-04T02:40:01.153Z] [INFO] scope is:  http://localhost:3000/
+[2026-11-04T02:40:01.154Z] [INFO] scope is:  http://localhost:3000/
+[2026-11-04T02:40:01.155Z] [INFO] Window lost focus
+[2026-11-04T02:40:01.157Z] [INFO] Tab became visible, ensuring audio context...
+[2026-11-04T02:40:01.158Z] [INFO] Window gained focus
+[2026-11-04T02:40:01.167Z] [INFO] Tab became visible, ensuring audio context...
+[2026-11-04T02:40:01.169Z] [INFO] Silent loop started successfully
+[2026-11-04T02:40:01.170Z] [INFO] Silent loop started successfully
+[2026-11-04T02:40:01.171Z] [INFO] Silent loop started successfully
+[2026-11-04T02:40:01.172Z] [INFO] Silent loop started successfully
+[2026-11-04T02:40:01.173Z] [INFO] Window lost focus
+[2026-11-04T02:40:01.182Z] [INFO] Silent loop started successfully
+[2026-11-04T02:40:01.184Z] [INFO] Silent loop started successfully
+[2026-11-04T02:40:01.185Z] [INFO] Silent loop started successfully
+[2026-11-04T02:40:01.186Z] [INFO] Silent loop started successfully
+[2026-11-04T02:40:01.187Z] [INFO] Silent loop started successfully
+[2026-11-04T02:40:01.189Z] [INFO] Silent loop started successfully
+[2026-11-04T02:40:01.195Z] [INFO] Silent loop started successfully
+[2026-11-04T02:40:01.196Z] [INFO] Silent loop started successfully

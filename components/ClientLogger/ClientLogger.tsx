@@ -1,51 +1,66 @@
 "use client"
-import { useEffect } from "react"
+import { useEffect, useRef } from "react"
 
 export default function ClientLogger() {
+  const logQueue = useRef<{level: string, message: string}[]>([])
+
   useEffect(() => {
-    // Save console methods
     const originalLog = console.log
     const originalWarn = console.warn
     const originalError = console.error
 
-    // Format complex objects into strings
     const formatArgs = (args: any[]) => 
       args.map(a => typeof a === 'object' ? JSON.stringify(a) : String(a)).join(' ')
 
-    // Send to API
-    const sendLog = (level: string, message: string) => {
-      fetch('/api/logger', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ level, message }),
-      }).catch(() => {}) // Catch network errors silently to avoid infinite loops
+    const flushLogs = () => {
+      if (logQueue.current.length === 0) return
+      const batch = [...logQueue.current]
+      logQueue.current = [] // Clear immediately
+
+      // Assuming your API is updated to handle an array of logs, 
+      // or you loop them here. For your current API:
+      batch.forEach(({level, message}) => {
+        fetch('/api/logger', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ level, message }),
+        }).catch(() => {})
+      })
     }
 
-    // Override methods
+    const queueLog = (level: string, message: string) => {
+      logQueue.current.push({ level, message })
+      if (level === "fatal" || level === "error" || logQueue.current.length >= 20) {
+        flushLogs()
+      }
+    }
+
     console.log = (...args) => {
       originalLog(...args)
-      sendLog("info", formatArgs(args))
+      queueLog("info", formatArgs(args))
     }
     console.warn = (...args) => {
       originalWarn(...args)
-      sendLog("warn", formatArgs(args))
+      queueLog("warn", formatArgs(args))
     }
     console.error = (...args) => {
       originalError(...args)
-      sendLog("error", formatArgs(args))
+      queueLog("error", formatArgs(args))
     }
 
-    // Catch unhandled React/Window crashes
     const handleUncaughtError = (event: ErrorEvent) => {
-      sendLog("fatal", `Uncaught Error: ${event.error?.stack || event.message}`)
+      queueLog("fatal", `Uncaught Error: ${event.error?.stack || event.message}`)
     }
     window.addEventListener("error", handleUncaughtError)
 
+    // Flush batch every 30 seconds to protect SD card
+    const flushInterval = setInterval(flushLogs, 30000)
+
     return () => {
-      // Restore on cleanup
       console.log = originalLog
       console.warn = originalWarn
       console.error = originalError
+      clearInterval(flushInterval)
       window.removeEventListener("error", handleUncaughtError)
     }
   }, [])
